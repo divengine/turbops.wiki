@@ -20,7 +20,7 @@ windows, on Linux and Windows.
 | Keyring credentials | Keys from the system keyring (optional) |
 | Saved commands | Argument lists with a declared effect, previewed, confirmed and recorded |
 | Audit | Every operation recorded, `audit list --json`, retention |
-| Local console | A shell on your own machine, from TurboFrame |
+| Local console | A shell on your own machine, from TurboFrame. Done in `main`, in the next release |
 | Web mode | Turbops in a browser on the same machine, with SSH and local consoles off unless turned on |
 | Speed under load | Measured by hand |
 | Packaging and wiki for 0.1.0 | Acceptance by a person on Linux and Windows, native and web |

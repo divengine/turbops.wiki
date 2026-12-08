@@ -41,6 +41,9 @@ not replace them, wrap them or reimplement them.
 - **One executable** for Linux and one for Windows, with the license texts of everything inside:
   [[Getting Started]].
 
+In `main`, for the next release: a **local console**, a shell on your own machine next to the server
+consoles ([[SSH Consoles#a-local-console]]).
+
 What is not there yet is listed plainly in [[Current Limitations]]; what is planned, in [[Roadmap]].
 
 ## A look

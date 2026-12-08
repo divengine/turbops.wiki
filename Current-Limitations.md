@@ -22,7 +22,7 @@ What Turbops 0.0.1 does not do yet. Some of it is planned ([[Roadmap]]); some is
 | Groups in the list | Groups and profiles work in the file, but the list shows every server, sorted by name |
 | Search or filter in the list | |
 | Editing groups, profiles and jump settings in the dialog | Edit `hosts.toml` by hand |
-| A local console (a shell on your own machine) | Planned |
+| A local console (a shell on your own machine) | Done in `main` (Servers > Local console, Alt+L), in the next release |
 | Themes and settings | Turbops uses TurboFrame's default colours |
 | Saving and restoring the open consoles | |
 | Web mode (Turbops in a browser) | Planned, with SSH consoles off unless turned on |

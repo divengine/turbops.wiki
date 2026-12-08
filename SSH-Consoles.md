@@ -51,6 +51,21 @@ A console follows its window: resize it with the mouse, zoom it, or tile the des
 the new size, so shells wrap and full-screen programs redraw to fit. A console opens at 80 x 24 and takes the
 window's size once it is shown.
 
+## A local console
+
+*In `main`, in the next release; not in 0.0.1.*
+
+**Servers > Local console**, or **Alt+L**, opens a shell on the machine Turbops runs on, in the same kind of
+window, with no SSH: no server, no key and nothing in the inventory.
+
+- The shell is yours: `$SHELL` (or `/bin/sh`) on Linux, `%COMSPEC%` (usually `cmd.exe`) on Windows, running
+  as you, in your home folder.
+- Its title starts with `Local:` and says whose shell on which machine it is, `Local: you@your-machine`, so it
+  is never mistaken for a server's.
+- Typing, history, selection, size and closing work as in a server's console; its history keeps 1000 lines.
+- It can be open next to server consoles, and as many as you like.
+- In web mode, when it comes, it is off: there it would be a shell on the machine serving Turbops.
+
 ## Several consoles
 
 ![Three consoles and the server list, tiled](images/consoles-tiled.png)

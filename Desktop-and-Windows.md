@@ -18,6 +18,7 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | Menu | Entry | Does |
 |---|---|---|
 | Servers | Connect (Enter) | Opens the selected server in a new console window |
+| | Local console (Alt+L) | A shell on this machine, in a console window ([[SSH Consoles#a-local-console]]); not in 0.0.1 |
 | | Add (Ins), Edit (F4), Remove (Del) | Changes the inventory ([[Server Management]]) |
 | | Check host key | Checks the selected server's key without logging in |
 | | List | Brings the server list back |
@@ -75,5 +76,5 @@ colours poorly. There is no theme setting in Turbops yet.
 
 ## Exiting
 
-**Alt+X** or **Servers > Exit**. With consoles open, Turbops asks first, then closes every session, each within
+**Alt+X** or **Servers > Exit**. With consoles open, server or local, Turbops asks first, then closes every session, each within
 two seconds.

@@ -10,6 +10,7 @@ All the keys of Turbops 0.0.1. **Help > Keys** shows the main ones inside Turbop
 | Alt+X | Exit (asks first when consoles are open) |
 | Alt+1 ... Alt+9 | Brings up that window |
 | F6 | Brings up the next window |
+| Alt+L | Opens a local console: a shell on this machine (not in 0.0.1) |
 
 ## In the server list
 

@@ -1,0 +1,56 @@
+# Current Limitations
+
+What Turbops 0.0.1 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
+
+## Connecting
+
+| Not yet | What happens | Instead, for now |
+|---|---|---|
+| Jump hosts (`jump` in the inventory) | The server is refused, saying why | Run Turbops on a host that reaches it ([[Practical Workflows]]) |
+| Keys in the system keyring (`keyring:`) | Refused when connecting, saying why | The SSH agent or a key file |
+| Passwords and keyboard-interactive login | Not offered | Keys |
+| `~/.ssh/config` | Not read: user, port and key come from the inventory | Put them in the inventory |
+| Host certificates (`@cert-authority`) | Such a server is blocked | Trust its host key directly |
+| Agent forwarding, port forwarding, X11 forwarding | Not offered | |
+| Copying files (SFTP, scp) | Not offered | `scp`/`rsync` from a console, or Midnight Commander's own SFTP link |
+| Reconnecting on its own | A lost session stays lost | Enter on the server again; `tmux` on the server keeps your work |
+
+## The desktop
+
+| Not yet | Notes |
+|---|---|
+| Groups in the list | Groups and profiles work in the file, but the list shows every server, sorted by name |
+| Search or filter in the list | |
+| Editing groups, profiles and jump settings in the dialog | Edit `hosts.toml` by hand |
+| A local console (a shell on your own machine) | Planned |
+| Themes and settings | Turbops uses TurboFrame's default colours |
+| Saving and restoring the open consoles | |
+| Web mode (Turbops in a browser) | Planned, with SSH consoles off unless turned on |
+
+## Operations
+
+| Not yet | Notes |
+|---|---|
+| Command line for servers (list, check, with JSON) | Only `--version`, `--check`, `--home` today |
+| Saved commands, previewed and confirmed | Planned |
+| A full audit of every operation | Only the trust of host keys is recorded today |
+
+## Platforms and packaging
+
+| Not yet | Notes |
+|---|---|
+| macOS, Linux on arm64 | No executables yet; install from source |
+| Linux older than glibc 2.35 | The executable does not run; install from source |
+| Signed executables | Windows may warn on the first run |
+| Packages (`.deb`, `.rpm`, `.msi`), an updater | Replace the executable to update |
+
+## Nesting
+
+Turbops inside Turbops works, with the limits in [[Nested Applications]]: Ctrl+] always goes to the outermost
+Turbops, and the inner desktop is reached with the mouse.
+
+## Left out on purpose
+
+- **No plugins.** Turbops composes with your servers' own programs instead.
+- **Never writing `~/.ssh/known_hosts`.** Your other SSH tools are not changed by what you trust in Turbops.
+- **No secrets in files.** Passphrases are asked and not kept; the inventory holds references only.

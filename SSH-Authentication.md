@@ -1,0 +1,80 @@
+# SSH Authentication
+
+Turbops logs in with keys: the keys of your SSH agent, or a private key file. It never stores a key, a
+passphrase or a password, and it reads nothing of your SSH setup but the key you chose for the server.
+
+## The choices
+
+| In the dialog | In the inventory | Logs in with |
+|---|---|---|
+| SSH agent | `credential = "agent:"` (the default) | Any key the running agent holds |
+| (file only) | `credential = "agent:SHA256:..."` | Only the agent's key with that fingerprint, as `ssh-add -l` shows it |
+| Key file | `credential = "file:~/.ssh/id_ed25519"` | That private key file |
+
+`keyring:` credentials are accepted in the file but refused when you connect: keys in the system keyring are
+planned ([[Roadmap]]). Passwords are not supported.
+
+## The SSH agent
+
+The agent holds your unlocked keys, so you type a passphrase once per session, not once per connection.
+
+**Linux**
+
+```bash
+eval "$(ssh-agent)"          # if your desktop session does not start one
+ssh-add ~/.ssh/id_ed25519
+ssh-add -l                   # the keys and their fingerprints
+turbops
+```
+
+Start Turbops from a shell where `SSH_AUTH_SOCK` is set, or Turbops will say "No SSH agent is running, or
+Turbops cannot reach it."
+
+**Windows**: the **OpenSSH Authentication Agent** service (set it to start automatically in Services, then
+`ssh-add` in PowerShell), or **Pageant**.
+
+To use one key of several, put its fingerprint in the inventory: `credential = "agent:SHA256:..."`, copied
+from `ssh-add -l`. The agent has 10 seconds to answer. Turbops lets it go once logged in, and never forwards it
+to the server.
+
+## A key file
+
+Choose **Key file** in the server dialog and give the private key's path, or pick it with **Browse**. Only the
+path is saved. `~` works in paths.
+
+If the key has a passphrase, Turbops asks for it when you connect:
+
+![The passphrase dialog](images/passphrase.png)
+
+- It is hidden as you type, used to read the key, and not kept. The line is emptied whether you accept or
+  cancel.
+- A wrong passphrase is asked again, three times at most.
+- It is asked each time you connect. For fewer questions, load the key in the agent instead.
+
+The key formats are those AsyncSSH reads, among them OpenSSH's own (`-----BEGIN OPENSSH PRIVATE KEY-----`,
+including passphrase-protected Ed25519 keys) and PEM.
+
+## What Turbops sends, and what it does not
+
+- Only the keys you chose are offered. Default key files (`~/.ssh/id_*`) are not tried on their own.
+- No password, no keyboard-interactive login.
+- `~/.ssh/config` is not read: user, port and key come from the inventory.
+- No agent forwarding, so a server cannot use your agent.
+- Logging in has 15 seconds, and opening the shell another 15.
+
+## A new server: setting up the key
+
+On your machine, if you have no key yet:
+
+```bash
+ssh-keygen -t ed25519 -C "you@laptop"
+```
+
+Then put the public key on the server, with your usual means (`ssh-copy-id`, your provider's panel, or
+`~/.ssh/authorized_keys` by hand). Turbops does not copy keys to servers.
+
+## When the server refuses
+
+"The server refused the key for admin." means the server did not accept any key offered for that user. Check
+the user in the dialog, that the public key is in that user's `~/.ssh/authorized_keys` on the server, and,
+with the agent, that `ssh-add -l` lists the key. More in [[Troubleshooting]].

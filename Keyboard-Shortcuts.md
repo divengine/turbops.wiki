@@ -1,0 +1,67 @@
+# Keyboard Shortcuts
+
+All the keys of Turbops 0.0.1. **Help > Keys** shows the main ones inside Turbops.
+
+## Anywhere on the desktop
+
+| Key | Does |
+|---|---|
+| F10 | Opens the menu bar |
+| Alt+X | Exit (asks first when consoles are open) |
+| Alt+1 ... Alt+9 | Brings up that window |
+| F6 | Brings up the next window |
+
+## In the server list
+
+| Key | Does |
+|---|---|
+| Up, Down, PageUp, PageDown, Home, End | Moves the selection |
+| Enter | Connects to the selected server in a new console |
+| Insert | Adds a server |
+| F4 | Edits the selected server |
+| Delete | Removes the selected server, after a question |
+
+## In a console
+
+| Key | Does |
+|---|---|
+| Any key | Goes to the server, F-keys and Alt combinations included |
+| Ctrl+] | Gives the keyboard back to the desktop until you click the console |
+| Shift+PageUp, Shift+PageDown | Scrolls the history |
+| Drag (mouse) | Selects and copies; Shift+drag when the program uses the mouse |
+| Mouse wheel | Scrolls the history; Shift+wheel when the program uses the mouse |
+
+## In menus
+
+| Key | Does |
+|---|---|
+| Left, Right | The previous or next menu |
+| Up, Down | Moves in the menu |
+| Enter | Runs the entry |
+| The highlighted letter | Runs that entry |
+| Esc | Closes the menu |
+
+## In dialogs
+
+| Key | Does |
+|---|---|
+| Tab, Shift+Tab | Next or previous field |
+| Enter | The default button (OK) |
+| Esc | Cancel |
+| Space | Presses the focused button or picks the focused choice |
+
+## Menu entries without a key
+
+| Entry | Does |
+|---|---|
+| Servers > Check host key | Checks the selected server's key without logging in |
+| Servers > List | Brings the server list back |
+| Servers > Reload | Reads the inventory file again |
+| Window > Tile | Arranges the windows side by side |
+| Window > Close | Closes the active window |
+| Help > Keys, Help > About | The keys; the version and the inventory in use |
+
+## Keys in nested desktops
+
+When another Turbops (or another TurboFrame desktop) runs inside a console, the outer Turbops takes Ctrl+]
+first. See [[Nested Applications]] for how to reach the inner desktop.

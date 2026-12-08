@@ -1,0 +1,38 @@
+# Roadmap
+
+**Everything on this page is planned, not available.** What works today is in [[Home]] and
+[[Current Limitations]]. The order can change; the repository's
+[docs/roadmap.md](https://github.com/divengine/turbops/blob/main/docs/roadmap.md) is the reference.
+
+## Done: the first delivery (0.0.1)
+
+A usable SSH client: download Turbops, add your servers, check their host keys and work on them in console
+windows, on Linux and Windows.
+
+## Next, towards 0.1.0
+
+| Step | What |
+|---|---|
+| Jump hosts | Connect through a bastion; the final host's key is checked too; no agent forwarding |
+| Operations and results | Every action with its effect, confirmation, timeout, and an honest "unknown" result when a connection drops halfway |
+| Connections | Keep, close all, typed errors |
+| Command line | List and show hosts, check a host, with JSON output for scripts |
+| Keyring credentials | Keys from the system keyring (optional) |
+| Saved commands | Argument lists with a declared effect, previewed, confirmed and recorded |
+| Audit | Every operation recorded, `audit list --json`, retention |
+| Local console | A shell on your own machine, from TurboFrame |
+| Web mode | Turbops in a browser on the same machine, with SSH and local consoles off unless turned on |
+| Speed under load | Measured by hand |
+| Packaging and wiki for 0.1.0 | Acceptance by a person on Linux and Windows, native and web |
+
+## Later
+
+The design leaves room for an optional helper on servers and for several nodes, after 0.1.0. They are ideas,
+not plans with dates.
+
+## Decided against, for 0.1
+
+- Reading `~/.ssh/config`: hosts come from the inventory.
+- A plugin architecture: reuse goes through separate libraries.
+
+Ideas and requests: [issues](https://github.com/divengine/turbops/issues).

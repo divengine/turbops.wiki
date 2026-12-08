@@ -1,0 +1,79 @@
+# Desktop and Windows
+
+Turbops is a TurboFrame desktop: a menu bar at the top, a status line at the bottom, and numbered windows in
+between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision program, you already know it.
+
+![The desktop with the Servers menu open](images/menu.png)
+
+## The parts
+
+- **Menu bar**: **Servers**, **Window**, **Help**. **F10** opens it; the highlighted letter picks an entry.
+- **Status line**: the keys you can press now, and Turbops's short messages (a host key that matched,
+  "Saved.", a hint when a command needs a selected server).
+- **Windows**: the server list (window 1) and one window per console. Each has a number, shown on its frame.
+- **Dialogs**: forms and questions, in front of everything until you answer.
+
+## The menus
+
+| Menu | Entry | Does |
+|---|---|---|
+| Servers | Connect (Enter) | Opens the selected server in a new console window |
+| | Add (Ins), Edit (F4), Remove (Del) | Changes the inventory ([[Server Management]]) |
+| | Check host key | Checks the selected server's key without logging in |
+| | List | Brings the server list back |
+| | Reload | Reads the inventory file again |
+| | Exit (Alt+X) | Closes every console and exits, asking first if consoles are open |
+| Window | Tile | Arranges the windows side by side, filling the desktop |
+| | Next (F6) | Brings up the next window |
+| | Close | Closes the active window (for a console, ends its session) |
+| Help | Keys | The keys, in short |
+| | About | The version and the inventory file in use |
+
+## Windows with the keyboard
+
+| Key | Does |
+|---|---|
+| Alt+1 ... Alt+9 | Brings up that window |
+| F6 | The next window |
+| Window > Tile | Side by side |
+| Window > Close | Closes the active window |
+
+In a console, the keys go to the server. Press **Ctrl+]** first to give the keyboard back to the desktop, then
+use F10, Alt+number or F6.
+
+## Windows with the mouse
+
+| Action | Does |
+|---|---|
+| Click a window | Brings it up (and for a console, gives it the keyboard) |
+| Drag the title bar | Moves the window |
+| Drag a lower corner | Resizes it |
+| The `[▲]` box on the frame | Zooms the window to the whole desktop; `[▼]` puts it back |
+| The `[■]` box on the frame | Closes it |
+| Click a menu | Opens it |
+
+A console that is resized tells the server its new size, so the shell and full-screen programs redraw to fit.
+
+## Arranging your work
+
+**Tile** gives every window an equal part of the desktop: two consoles side by side, four in a grid.
+
+![Four windows tiled](images/consoles-tiled.png)
+
+Some habits that work well:
+
+- Keep the server list as window 1: **Ctrl+]**, **Alt+1**, pick a server, **Enter**, and you have a new
+  console.
+- Zoom (`[▲]`) the console you are working in, and tile again when you want to see everything.
+- Close the server list (**Window > Close**) when you need the room; **Servers > List** brings it back.
+
+## Colours and terminals
+
+Turbops draws with the colours your terminal offers. Use a terminal with 256 colours or more (most Linux
+terminals, Windows Terminal, tmux with `xterm-256color`). The old Windows console window draws lines and
+colours poorly. There is no theme setting in Turbops yet.
+
+## Exiting
+
+**Alt+X** or **Servers > Exit**. With consoles open, Turbops asks first, then closes every session, each within
+two seconds.

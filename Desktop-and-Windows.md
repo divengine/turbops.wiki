@@ -27,6 +27,7 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | Window | Tile | Arranges the windows side by side, filling the desktop |
 | | Next (F6) | Brings up the next window |
 | | Close | Closes the active window (for a console, ends its session) |
+| Options | Colors | The theme and the colour depth (not in 0.0.1) |
 | Help | Keys | The keys, in short |
 | | About | The version and the inventory file in use |
 
@@ -72,7 +73,13 @@ Some habits that work well:
 
 Turbops draws with the colours your terminal offers. Use a terminal with 256 colours or more (most Linux
 terminals, Windows Terminal, tmux with `xterm-256color`). The old Windows console window draws lines and
-colours poorly. There is no theme setting in Turbops yet.
+colours poorly.
+
+**Options > Colors** (in `main`, in the next release; not in 0.0.1) picks the theme: the whole desktop takes
+each one as you move through the list, OK keeps it for the next start, Cancel goes back. The colour depth
+there (automatic, true colour, 256 or 16) is for a terminal that says less than it can, as often over SSH or
+tmux, and applies from the next start. The server list uses the theme's list colours: in the default theme,
+black on cyan with the selected server in cyan on black.
 
 ## Exiting
 

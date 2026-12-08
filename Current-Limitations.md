@@ -23,7 +23,7 @@ What Turbops 0.0.1 does not do yet. Some of it is planned ([[Roadmap]]); some is
 | Search or filter in the list | |
 | Editing groups, profiles and jump settings in the dialog | Edit `hosts.toml` by hand |
 | A local console (a shell on your own machine) | Done in `main` (Servers > Local console, Alt+L), in the next release |
-| Themes and settings | Turbops uses TurboFrame's default colours |
+| Settings other than the colours | Options > Colors (in `main`, in the next release) keeps the theme; nothing else is set in the program |
 | Saving and restoring the open consoles | |
 | Web mode (Turbops in a browser) | Planned, with SSH consoles off unless turned on |
 

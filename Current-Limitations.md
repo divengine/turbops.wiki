@@ -1,6 +1,6 @@
 # Current Limitations
 
-What Turbops 0.0.1 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
+What Turbops 0.0.2 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
 
 ## Connecting
 
@@ -22,8 +22,7 @@ What Turbops 0.0.1 does not do yet. Some of it is planned ([[Roadmap]]); some is
 | Groups in the list | Groups and profiles work in the file, but the list shows every server, sorted by name |
 | Search or filter in the list | |
 | Editing groups, profiles and jump settings in the dialog | Edit `hosts.toml` by hand |
-| A local console (a shell on your own machine) | Done in `main` (Servers > Local console, Alt+L), in the next release |
-| Settings other than the colours | Options > Colors (in `main`, in the next release) keeps the theme; nothing else is set in the program |
+| Settings other than the colours | Options > Colors keeps the theme; nothing else is set in the program |
 | Saving and restoring the open consoles | |
 | Web mode (Turbops in a browser) | Planned, with SSH consoles off unless turned on |
 

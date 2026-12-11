@@ -26,7 +26,7 @@ not replace them, wrap them or reimplement them.
   terminal runs in a Turbops console, and that includes other TurboFrame desktops and Turbops itself
   ([[Nested Applications]]).
 
-## What it does today (0.0.1)
+## What it does today (0.0.2)
 
 - **A list of your servers** from one small TOML file, edited in a dialog or by hand: [[Server Management]],
   [[Configuration]].
@@ -36,13 +36,13 @@ not replace them, wrap them or reimplement them.
   kept: [[SSH Authentication]].
 - **SSH consoles in windows**: several at once, on the same server or others, with history, selection and
   copy, and resizing that the server follows: [[SSH Consoles]], [[Desktop and Windows]].
+- **Local consoles**: a shell on your own machine next to the server consoles (Alt+L):
+  [[SSH Consoles#a-local-console]].
+- **Themes**: Options > Colors, kept for the next start: [[Desktop and Windows#colours-and-terminals]].
 - **Full-screen programs** over SSH: monitors, file managers, editors, other terminal desktops:
   [[Practical Workflows]].
 - **One executable** for Linux and one for Windows, with the license texts of everything inside:
   [[Getting Started]].
-
-In `main`, for the next release: a **local console**, a shell on your own machine next to the server
-consoles ([[SSH Consoles#a-local-console]]).
 
 What is not there yet is listed plainly in [[Current Limitations]]; what is planned, in [[Roadmap]].
 

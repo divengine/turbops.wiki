@@ -53,7 +53,7 @@ window's size once it is shown.
 
 ## A local console
 
-*In `main`, in the next release; not in 0.0.1.*
+*Since 0.0.2.*
 
 **Servers > Local console**, or **Alt+L**, opens a shell on the machine Turbops runs on, in the same kind of
 window, with no SSH: no server, no key and nothing in the inventory.

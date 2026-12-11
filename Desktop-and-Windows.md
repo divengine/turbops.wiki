@@ -18,7 +18,7 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | Menu | Entry | Does |
 |---|---|---|
 | Servers | Connect (Enter) | Opens the selected server in a new console window |
-| | Local console (Alt+L) | A shell on this machine, in a console window ([[SSH Consoles#a-local-console]]); not in 0.0.1 |
+| | Local console (Alt+L) | A shell on this machine, in a console window ([[SSH Consoles#a-local-console]]) |
 | | Add (Ins), Edit (F4), Remove (Del) | Changes the inventory ([[Server Management]]) |
 | | Check host key | Checks the selected server's key without logging in |
 | | List | Brings the server list back |
@@ -27,7 +27,7 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | Window | Tile | Arranges the windows side by side, filling the desktop |
 | | Next (F6) | Brings up the next window |
 | | Close | Closes the active window (for a console, ends its session) |
-| Options | Colors | The theme and the colour depth (not in 0.0.1) |
+| Options | Colors | The theme and the colour depth |
 | Help | Keys | The keys, in short |
 | | About | The version and the inventory file in use |
 
@@ -75,11 +75,11 @@ Turbops draws with the colours your terminal offers. Use a terminal with 256 col
 terminals, Windows Terminal, tmux with `xterm-256color`). The old Windows console window draws lines and
 colours poorly.
 
-**Options > Colors** (in `main`, in the next release; not in 0.0.1) picks the theme: the whole desktop takes
+**Options > Colors** (since 0.0.2) picks the theme: the whole desktop takes
 each one as you move through the list, OK keeps it for the next start, Cancel goes back. The colour depth
 there (automatic, true colour, 256 or 16) is for a terminal that says less than it can, as often over SSH or
-tmux, and applies from the next start. The server list uses the theme's list colours: in the default theme,
-black on cyan with the selected server in cyan on black.
+tmux, and applies from the next start. The server list is a cyan window: in the default theme black on cyan
+with a white frame, the selected server cyan on black. Every theme draws it in its own colours.
 
 ## Exiting
 

@@ -21,7 +21,7 @@ server list's title shows it too.
 | `hosts.toml.bak` | The inventory before the dialog's last save | The server dialog |
 | `known_hosts` | Host keys you trusted in Turbops, in OpenSSH's format | Turbops, when you type `yes` |
 | `turbops.db` | The audit table: the record of each key trusted | Turbops |
-| `settings.json` | The theme and colour depth only (not in 0.0.1) | Options > Colors, when you press OK |
+| `settings.json` | The theme and colour depth only (since 0.0.2) | Options > Colors, when you press OK |
 
 Turbops also reads `~/.ssh/known_hosts` and never writes it. It does not read `~/.ssh/config`.
 

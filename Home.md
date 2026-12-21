@@ -26,7 +26,7 @@ not replace them, wrap them or reimplement them.
   terminal runs in a Turbops console, and that includes other TurboFrame desktops and Turbops itself
   ([[Nested Applications]]).
 
-## What it does today (0.0.2)
+## What it does today (0.0.3)
 
 - **A list of your servers** from one small TOML file, edited in a dialog or by hand: [[Server Management]],
   [[Configuration]].

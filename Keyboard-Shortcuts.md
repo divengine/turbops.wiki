@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-All the keys of Turbops 0.0.2. **Help > Keys** shows the main ones inside Turbops.
+All the keys of Turbops 0.0.3. **Help > Keys** shows the main ones inside Turbops.
 
 ## Anywhere on the desktop
 

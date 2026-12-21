@@ -26,8 +26,8 @@ Turbops's messages are fixed texts. Find yours below.
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Linux: the local console says "The program could not start: posix_spawn: setsid unavailable" | Turbops runs on a Python installed by uv (`uv tool install`, or a uv-managed Python), and TurboFrame 0.5.1 in Turbops 0.0.2 could not start programs there | Fixed in `main` (TurboFrame 0.5.3), in the next release. Until then, use the executable, or install Turbops with pip or pipx on a Python not installed by uv ([[Installation]]) |
-| Linux: `yes \| head -1` (or any program writing to a closed pipe) prints "Broken pipe" | Programs in a local console started with SIGPIPE ignored, inherited from Python | Fixed in `main` (TurboFrame 0.5.3), in the next release: the program then ends quietly, as in any terminal. Harmless meanwhile |
+| Linux: the local console says "The program could not start: posix_spawn: setsid unavailable" | Turbops runs on a Python installed by uv (`uv tool install`, or a uv-managed Python), and TurboFrame 0.5.1 in Turbops 0.0.2 could not start programs there | Fixed in 0.0.3 (TurboFrame 0.5.3): update Turbops ([[Installation]]) |
+| Linux: `yes \| head -1` (or any program writing to a closed pipe) prints "Broken pipe" | Programs in a local console started with SIGPIPE ignored, inherited from Python | Fixed in 0.0.3 (TurboFrame 0.5.3): the program ends quietly, as in any terminal. Update Turbops ([[Installation]]) |
 
 ## Host keys
 

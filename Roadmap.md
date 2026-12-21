@@ -14,6 +14,11 @@ windows, on Linux and Windows.
 A local console (a shell on your own machine, from TurboFrame), Options > Colors, the server list in a cyan
 window, and TurboFrame 0.5.1.
 
+## In `main`, for the next release
+
+TurboFrame 0.5.3: local consoles start on Pythons installed by uv, and their programs end quietly on a closed
+pipe, as in any terminal (both on Linux).
+
 ## Next, towards 0.1.0
 
 | Step | What |

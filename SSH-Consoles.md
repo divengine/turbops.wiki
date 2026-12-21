@@ -65,6 +65,9 @@ window, with no SSH: no server, no key and nothing in the inventory.
 - Typing, history, selection, size and closing work as in a server's console; its history keeps 1000 lines.
 - It can be open next to server consoles, and as many as you like.
 - In web mode, when it comes, it is off: there it would be a shell on the machine serving Turbops.
+- On Linux, 0.0.2 has two known problems in local consoles, both fixed in `main` for the next release: it
+  cannot start a shell when Turbops runs on a Python installed by uv, and a program writing to a closed pipe
+  prints "Broken pipe" ([[Troubleshooting#the-local-console]]).
 
 ## Several consoles
 

@@ -22,6 +22,13 @@ Turbops's messages are fixed texts. Find yours below.
 | "Fix the inventory file first, then Servers > Reload." | The inventory has a problem | As above |
 | "file: changed since it was read; reload it and try again" | You edited it in an editor meanwhile | **Servers > Reload**, then edit again |
 
+## The local console
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| Linux: the local console says "The program could not start: posix_spawn: setsid unavailable" | Turbops runs on a Python installed by uv (`uv tool install`, or a uv-managed Python), and TurboFrame 0.5.1 in Turbops 0.0.2 could not start programs there | Fixed in `main` (TurboFrame 0.5.3), in the next release. Until then, use the executable, or install Turbops with pip or pipx on a Python not installed by uv ([[Installation]]) |
+| Linux: `yes \| head -1` (or any program writing to a closed pipe) prints "Broken pipe" | Programs in a local console started with SIGPIPE ignored, inherited from Python | Fixed in `main` (TurboFrame 0.5.3), in the next release: the program then ends quietly, as in any terminal. Harmless meanwhile |
+
 ## Host keys
 
 | Message | Cause | Fix |

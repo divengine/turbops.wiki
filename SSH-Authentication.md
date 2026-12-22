@@ -31,7 +31,8 @@ Start Turbops from a shell where `SSH_AUTH_SOCK` is set, or Turbops will say "No
 Turbops cannot reach it."
 
 **Windows**: the **OpenSSH Authentication Agent** service (set it to start automatically in Services, then
-`ssh-add` in PowerShell), or **Pageant**.
+`ssh-add` in PowerShell). Pageant is not supported: AsyncSSH reaches it only through pywin32, which the
+Windows executable does not carry. With only Pageant running, use a key file instead.
 
 To use one key of several, put its fingerprint in the inventory: `credential = "agent:SHA256:..."`, copied
 from `ssh-add -l`. The agent has 10 seconds to answer. Turbops lets it go once logged in, and never forwards it

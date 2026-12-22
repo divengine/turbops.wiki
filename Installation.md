@@ -72,9 +72,17 @@ folder to your user `PATH`. The executable is not signed yet, so SmartScreen may
 
 ## Updating and removing
 
-There is no updater. To update, put the new executable in place of the old one. To remove Turbops, delete the
-executable and its folder; your inventory and trusted keys stay in Turbops's folder until you delete it too
-([[Configuration]]).
+There is no updater. Your inventory, trusted keys, their record and your settings live in Turbops's own
+folder ([[Configuration]]), never next to the executable, so:
+
+- **Update:** download the new archive, check it against `SHA256SUMS`, and put its executable in place of the
+  old one. The folder stays and the new version reads it. Keep the old executable under another name if you
+  want a way back.
+- **Remove:** delete the executable and the folder it came in. Your inventory and trusted keys stay in
+  Turbops's folder until you delete that too (`~/.config/turbops`, `%APPDATA%\turbops`, or your `--home`).
+  `~/.ssh` is never written, so there is nothing to clean there.
+- **From source:** `pip install --upgrade "turbops @ git+https://github.com/divengine/turbops"`, and
+  `pip uninstall turbops`, in the same environment.
 
 ## From source
 

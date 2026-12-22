@@ -8,6 +8,7 @@ What Turbops 0.0.3 does not do yet. Some of it is planned ([[Roadmap]]); some is
 |---|---|---|
 | Jump hosts (`jump` in the inventory) | The server is refused, saying why | Run Turbops on a host that reaches it ([[Practical Workflows]]) |
 | Keys in the system keyring (`keyring:`) | Refused when connecting, saying why | The SSH agent or a key file |
+| Pageant on Windows | Not used as an agent | The OpenSSH Authentication Agent service, or a key file ([[SSH Authentication]]) |
 | Passwords and keyboard-interactive login | Not offered | Keys |
 | `~/.ssh/config` | Not read: user, port and key come from the inventory | Put them in the inventory |
 | Host certificates (`@cert-authority`) | Such a server is blocked | Trust its host key directly |

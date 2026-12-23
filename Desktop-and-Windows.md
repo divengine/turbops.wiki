@@ -24,9 +24,9 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | | List | Brings the server list back |
 | | Reload | Reads the inventory file again |
 | | Exit (Alt+X) | Closes every console and exits, asking first if consoles are open |
-| Window | List (Alt+0) (next release) | Every window, the one on top first: type to filter, Enter brings the chosen one up |
+| Window | List (Alt+0) | Every window, the one on top first: type to filter, Enter brings the chosen one up |
 | | Tile | Arranges the windows side by side, filling the desktop |
-| | Cascade (next release) | Staggers the windows, the one on top in front |
+| | Cascade | Staggers the windows, the one on top in front |
 | | Next (F6) | Brings up the next window |
 | | Close | Closes the active window (for a console, ends its session) |
 | Options | Colors | The theme and the colour depth |
@@ -38,10 +38,10 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | Key | Does |
 |---|---|
 | Alt+1 ... Alt+9 | Brings up that window |
-| Alt+0 (next release) | The window list: past nine windows too |
+| Alt+0 | The window list: past nine windows too |
 | F6 | The next window |
 | Window > Tile | Side by side |
-| Window > Cascade (next release) | Staggered |
+| Window > Cascade | Staggered |
 | Window > Close | Closes the active window |
 
 In a console, the keys go to the server. Press **Ctrl+]** first to give the keyboard back to the desktop, then
@@ -63,7 +63,7 @@ A console that is resized tells the server its new size, so the shell and full-s
 ## Arranging your work
 
 **Tile** gives every window an equal part of the desktop: two consoles side by side, four in a grid.
-**Cascade** (next release) staggers them so every title bar shows, and **Window > List** (Alt+0) finds a window by name
+**Cascade** staggers them so every title bar shows, and **Window > List** (Alt+0) finds a window by name
 when there are many.
 
 ![Four windows tiled](images/consoles-tiled.png)

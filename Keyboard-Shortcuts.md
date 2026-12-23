@@ -1,7 +1,6 @@
 # Keyboard Shortcuts
 
-All the keys of Turbops 0.0.3, plus those marked "next release", already on the main branch. **Help > Keys**
-shows the main ones inside Turbops.
+All the keys of Turbops 0.0.4. **Help > Keys** shows the main ones inside Turbops.
 
 ## Anywhere on the desktop
 
@@ -10,7 +9,7 @@ shows the main ones inside Turbops.
 | F10 | Opens the menu bar |
 | Alt+X | Exit (asks first when consoles are open) |
 | Alt+1 ... Alt+9 | Brings up that window |
-| Alt+0 | The window list, the one on top first (next release; in a console, after Ctrl+]) |
+| Alt+0 | The window list, the one on top first (in a console, after Ctrl+]) |
 | F6 | Brings up the next window |
 | Alt+L | Opens a local console: a shell on this machine |
 
@@ -60,9 +59,9 @@ shows the main ones inside Turbops.
 | Servers > Check host key | Checks the selected server's key without logging in |
 | Servers > List | Brings the server list back |
 | Servers > Reload | Reads the inventory file again |
-| Window > List | The window list, as Alt+0 (next release) |
+| Window > List | The window list, as Alt+0 |
 | Window > Tile | Arranges the windows side by side |
-| Window > Cascade | Staggers the windows, the one on top in front (next release) |
+| Window > Cascade | Staggers the windows, the one on top in front |
 | Window > Close | Closes the active window |
 | Help > Keys, Help > About | The keys; the version and the inventory in use |
 

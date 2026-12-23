@@ -26,7 +26,7 @@ not replace them, wrap them or reimplement them.
   terminal runs in a Turbops console, and that includes other TurboFrame desktops and Turbops itself
   ([[Nested Applications]]).
 
-## What it does today (0.0.3)
+## What it does today (0.0.4)
 
 - **A list of your servers** from one small TOML file, edited in a dialog or by hand: [[Server Management]],
   [[Configuration]].
@@ -38,6 +38,7 @@ not replace them, wrap them or reimplement them.
   copy, and resizing that the server follows: [[SSH Consoles]], [[Desktop and Windows]].
 - **Local consoles**: a shell on your own machine next to the server consoles (Alt+L):
   [[SSH Consoles#a-local-console]].
+- **Many windows**: Tile, Cascade, and a window list (Alt+0): [[Desktop and Windows]].
 - **Themes**: Options > Colors, kept for the next start: [[Desktop and Windows#colours-and-terminals]].
 - **Full-screen programs** over SSH: monitors, file managers, editors, other terminal desktops:
   [[Practical Workflows]].

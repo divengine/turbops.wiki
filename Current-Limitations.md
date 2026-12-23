@@ -1,6 +1,6 @@
 # Current Limitations
 
-What Turbops 0.0.3 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
+What Turbops 0.0.4 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
 
 ## Connecting
 

@@ -24,6 +24,11 @@ pipe, as in any terminal (both on Linux).
 TurboFrame 0.6.1, Window > List (Alt+0) and Window > Cascade. Alt+0 stays the program's in a console that
 has the keyboard.
 
+## On main, for the next release
+
+Window > Dock list: the server list at the left edge, with Tile and Cascade beside it. Its place, docked or
+not, is kept for the next start.
+
 ## Next, towards 0.1.0
 
 | Step | What |

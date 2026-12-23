@@ -19,6 +19,11 @@ window, and TurboFrame 0.5.1.
 TurboFrame 0.5.3: local consoles start on Pythons installed by uv, and their programs end quietly on a closed
 pipe, as in any terminal (both on Linux).
 
+## On main, for the next release
+
+TurboFrame 0.6.1, Window > List (Alt+0) and Window > Cascade. Alt+0 stays the program's in a console that
+has the keyboard.
+
 ## Next, towards 0.1.0
 
 | Step | What |

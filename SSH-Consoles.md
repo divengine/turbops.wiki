@@ -26,7 +26,7 @@ htop get their own keys. The one exception:
 
 | Key | Does |
 |---|---|
-| **Ctrl+]** | Gives the keyboard back to the desktop: F10, Alt+number, F6 work again. Click the console to type in it again |
+| **Ctrl+]** | Gives the keyboard back to the desktop: F10, Alt+number, F6 (and Alt+0, next release) work again. Click the console to type in it again |
 
 ## History, selection, copy and paste
 
@@ -74,7 +74,8 @@ window, with no SSH: no server, no key and nothing in the inventory.
 ![Three consoles and the server list, tiled](images/consoles-tiled.png)
 
 - **Window > Tile** arranges them; **Alt+number** or **F6** moves between them (after **Ctrl+]** when you are
-  in a console).
+  in a console). In the next release, **Window > Cascade** staggers them and **Window > List** (**Alt+0**)
+  picks one by name; in a console that has the keyboard, Alt+0 goes to the program.
 - Each console's title says which server and user it is: `web-01: deploy@web-01.example.com`.
 - Consoles are independent: closing one, or losing its connection, does not touch the others.
 

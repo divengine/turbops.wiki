@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-All the keys of Turbops 0.0.4. **Help > Keys** shows the main ones inside Turbops.
+All the keys of Turbops 0.0.5. **Help > Keys** shows the main ones inside Turbops.
 
 ## Anywhere on the desktop
 
@@ -62,7 +62,7 @@ All the keys of Turbops 0.0.4. **Help > Keys** shows the main ones inside Turbop
 | Window > List | The window list, as Alt+0 |
 | Window > Tile | Arranges the windows side by side |
 | Window > Cascade | Staggers the windows, the one on top in front |
-| Window > Dock list | The server list at the left edge, or free again (next release) |
+| Window > Dock list | The server list at the left edge, or free again |
 | Window > Close | Closes the active window |
 | Help > Keys, Help > About | The keys; the version and the inventory in use |
 

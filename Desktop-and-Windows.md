@@ -29,7 +29,7 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | | Cascade | Staggers the windows, the one on top in front |
 | | Next (F6) | Brings up the next window |
 | | Close | Closes the active window (for a console, ends its session) |
-| | Dock list (next release) | Keeps the server list at the left edge; again, frees it |
+| | Dock list | Keeps the server list at the left edge; again, frees it |
 | Options | Colors | The theme and the colour depth |
 | Help | Keys | The keys, in short |
 | | About | The version and the inventory file in use |
@@ -76,7 +76,7 @@ Some habits that work well:
 - Zoom (`[▲]`) the console you are working in, and tile again when you want to see everything.
 - Close the server list (**Window > Close**) when you need the room; **Servers > List** brings it back.
 
-## Docking the server list (next release)
+## Docking the server list
 
 **Window > Dock list** keeps the server list against the left edge, as tall as the desktop and 40 columns wide
 the first time; drag its lower corner to change the width. **Tile** and **Cascade** then arrange the consoles

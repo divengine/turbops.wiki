@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-All the keys of Turbops 0.0.5. **Help > Keys** shows the main ones inside Turbops.
+All the keys of Turbops 0.0.6. **Help > Keys** shows the main ones inside Turbops.
 
 ## Anywhere on the desktop
 
@@ -57,7 +57,7 @@ All the keys of Turbops 0.0.5. **Help > Keys** shows the main ones inside Turbop
 | Entry | Does |
 |---|---|
 | Servers > Check host key | Checks the selected server's key without logging in |
-| Servers > Tunnels | The open tunnels and their traffic (next release); in it, Delete closes the selected one |
+| Servers > Tunnels | The open tunnels and their traffic; in it, Delete closes the selected one |
 | Servers > List | Brings the server list back |
 | Servers > Reload | Reads the inventory file again |
 | Window > List | The window list, as Alt+0 |

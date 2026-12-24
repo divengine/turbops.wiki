@@ -92,7 +92,7 @@ the same key, and `files-01` as `ops` with the office key, on port 2222.
 | | `groups` | A list of group ids |
 | | `profile` | A profile id |
 | | `description` | Free text |
-| | `tunnels` | Ports forwarded through its connection, `[[hosts.ID.tunnels]]` (next release): [[Tunnels]] |
+| | `tunnels` | Ports forwarded through its connection, `[[hosts.ID.tunnels]]` (since 0.0.6): [[Tunnels]] |
 | `[profiles.ID]` | `user` | The remote user |
 | | `port` | 1 to 65535 |
 | | `credential` | Where the key is (below) |

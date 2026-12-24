@@ -1,6 +1,6 @@
 # Tunnels
 
-> In the next release: on the main branch now, not in Turbops 0.0.5.
+> Since Turbops 0.0.6.
 
 A tunnel forwards a port through a server's SSH connection, as `ssh -L` and `ssh -R` do. Use it to reach a
 database, an internal web panel or a test Odoo on a server from this machine, or to let a server reach a port of

@@ -29,7 +29,7 @@ reads.
 | Port | `22` | 1 to 65535 |
 | User | `admin` | The remote account |
 | Authentication | SSH agent, or Key file | See [[SSH Authentication]] |
-| Key file | `~/.ssh/id_ed25519` | Only the path is saved, never the key. **Browse** starts in `~/.ssh` |
+| Key file | `~/.ssh/id_ed25519` | Only the path is saved, never the key. **Browse** starts in `~/.ssh`; in it, Backspace goes up a folder and Ctrl+H shows hidden files |
 | Description | `PostgreSQL primary` | Free text, shown in the list. Never a secret |
 
 ![The server dialog](images/add-server.png)

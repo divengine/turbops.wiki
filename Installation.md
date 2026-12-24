@@ -41,7 +41,7 @@ sha256sum -c --ignore-missing SHA256SUMS
 ```
 
 ```powershell
-Get-FileHash .\turbops-0.0.5-windows-x86_64.zip   # the hash must match its line in SHA256SUMS
+Get-FileHash .\turbops-0.0.6-windows-x86_64.zip   # the hash must match its line in SHA256SUMS
 ```
 
 Then `turbops --check` (Windows: `.\turbops.exe --check`) must say `ok`.
@@ -54,8 +54,8 @@ next to the program.
 
 ```bash
 mkdir -p ~/.local/opt ~/.local/bin
-tar xzf turbops-0.0.5-linux-x86_64.tar.gz -C ~/.local/opt
-cp ~/.local/opt/turbops-0.0.5-linux-x86_64/turbops ~/.local/bin/
+tar xzf turbops-0.0.6-linux-x86_64.tar.gz -C ~/.local/opt
+cp ~/.local/opt/turbops-0.0.6-linux-x86_64/turbops ~/.local/bin/
 turbops --version
 ```
 
@@ -63,8 +63,8 @@ turbops --version
 you use a server as an administration desktop ([[Nested Applications]]):
 
 ```bash
-sudo tar xzf turbops-0.0.5-linux-x86_64.tar.gz -C /opt
-sudo ln -s /opt/turbops-0.0.5-linux-x86_64/turbops /usr/local/bin/turbops
+sudo tar xzf turbops-0.0.6-linux-x86_64.tar.gz -C /opt
+sudo ln -s /opt/turbops-0.0.6-linux-x86_64/turbops /usr/local/bin/turbops
 ```
 
 **Windows.** Keep the unzipped folder where you like, and run `turbops.exe` from Windows Terminal, or add the
@@ -91,14 +91,14 @@ someone else.
 
 ```bash
 python -m venv .venv && . .venv/bin/activate     # Windows: .venv\Scripts\activate
-pip install "turbops @ git+https://github.com/divengine/turbops@v0.0.5"
+pip install "turbops @ git+https://github.com/divengine/turbops@v0.0.6"
 turbops --check
 ```
 
 Or with the wheel of a release:
 
 ```bash
-pipx install https://github.com/divengine/turbops/releases/download/v0.0.5/turbops-0.0.5-py3-none-any.whl
+pipx install https://github.com/divengine/turbops/releases/download/v0.0.6/turbops-0.0.6-py3-none-any.whl
 ```
 
 ## The command line

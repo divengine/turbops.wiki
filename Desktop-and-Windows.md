@@ -21,7 +21,7 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | | Local console (Alt+L) | A shell on this machine, in a console window ([[SSH Consoles#a-local-console]]) |
 | | Add (Ins), Edit (F4), Remove (Del) | Changes the inventory ([[Server Management]]) |
 | | Check host key | Checks the selected server's key without logging in |
-| | Tunnels (next release) | The open tunnels and their traffic; closes them ([[Tunnels]]) |
+| | Tunnels | The open tunnels and their traffic; closes them ([[Tunnels]]) |
 | | List | Brings the server list back |
 | | Reload | Reads the inventory file again |
 | | Exit (Alt+X) | Closes every console and exits, asking first if consoles are open |
@@ -98,6 +98,9 @@ each one as you move through the list, OK keeps it for the next start, Cancel go
 there (automatic, true colour, 256 or 16) is for a terminal that says less than it can, as often over SSH or
 tmux, and applies from the next start. The server list is a cyan window: in the default theme black on cyan
 with a white frame, the selected server cyan on black. Every theme draws it in its own colours.
+
+Under `NO_COLOR` (since 0.0.6), a first start with no theme kept is phosphor-white, black and greys; a theme
+chosen in Options > Colors still wins.
 
 ## Exiting
 

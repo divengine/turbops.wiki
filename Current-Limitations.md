@@ -1,6 +1,6 @@
 # Current Limitations
 
-What Turbops 0.0.6 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
+What Turbops 0.0.7 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
 
 ## Connecting
 
@@ -15,6 +15,7 @@ What Turbops 0.0.6 does not do yet. Some of it is planned ([[Roadmap]]); some is
 | Agent forwarding, X11 forwarding, dynamic forwarding (`ssh -D`) | Not offered | |
 | Port forwarding (`ssh -L`, `ssh -R`) | Declared per host in the inventory, opened with its console (since 0.0.6) | [[Tunnels]] |
 | Copying files (SFTP, scp) | Not offered | `scp`/`rsync` from a console, or Midnight Commander's own SFTP link |
+| Actions from the health panel (restart a service) | The panel only reads (since 0.0.7) | A console |
 | Reconnecting on its own | A lost session stays lost | Enter on the server again; `tmux` on the server keeps your work |
 
 ## The desktop

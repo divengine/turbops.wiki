@@ -11,6 +11,7 @@
 * [[Desktop and Windows]]
 * [[SSH Consoles]]
 * [[Tunnels]]
+* [[Health Panel]]
 * [[Practical Workflows]]
 * [[Nested Applications]]
 

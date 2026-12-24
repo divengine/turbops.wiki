@@ -93,6 +93,7 @@ the same key, and `files-01` as `ops` with the office key, on port 2222.
 | | `profile` | A profile id |
 | | `description` | Free text |
 | | `tunnels` | Ports forwarded through its connection, `[[hosts.ID.tunnels]]` (since 0.0.6): [[Tunnels]] |
+| | `tls` | TLS services whose certificates the health panel looks at, such as `[443, "mail.example.test:993"]` (since 0.0.7): [[Health Panel]] |
 | `[profiles.ID]` | `user` | The remote user |
 | | `port` | 1 to 65535 |
 | | `credential` | Where the key is (below) |

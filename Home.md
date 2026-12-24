@@ -26,7 +26,7 @@ not replace them, wrap them or reimplement them.
   terminal runs in a Turbops console, and that includes other TurboFrame desktops and Turbops itself
   ([[Nested Applications]]).
 
-## What it does today (0.0.6)
+## What it does today (0.0.7)
 
 - **A list of your servers** from one small TOML file, edited in a dialog or by hand: [[Server Management]],
   [[Configuration]].
@@ -42,6 +42,8 @@ not replace them, wrap them or reimplement them.
   kept for the next start: [[Desktop and Windows]].
 - **Tunnels**: ports forwarded through a server, as `ssh -L` and `ssh -R`, with their traffic in a window:
   [[Tunnels]].
+- **A health panel**: a server's load, memory, disks, failed units, journal errors, containers and
+  certificates, read with standard commands and nothing installed: [[Health Panel]].
 - **Themes**: Options > Colors, kept for the next start: [[Desktop and Windows#colours-and-terminals]].
 - **Full-screen programs** over SSH: monitors, file managers, editors, other terminal desktops:
   [[Practical Workflows]].

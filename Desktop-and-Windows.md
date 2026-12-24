@@ -21,6 +21,7 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | | Local console (Alt+L) | A shell on this machine, in a console window ([[SSH Consoles#a-local-console]]) |
 | | Add (Ins), Edit (F4), Remove (Del) | Changes the inventory ([[Server Management]]) |
 | | Check host key | Checks the selected server's key without logging in |
+| | Health | The selected server's health, only read ([[Health Panel]]) |
 | | Tunnels | The open tunnels and their traffic; closes them ([[Tunnels]]) |
 | | List | Brings the server list back |
 | | Reload | Reads the inventory file again |

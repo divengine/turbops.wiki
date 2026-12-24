@@ -34,6 +34,12 @@ not, is kept for the next start.
 TurboFrame 0.7.0. Tunnels: ports forwarded through a server (`ssh -L`, `ssh -R`), declared per host in the inventory, opened
 with its console, listed with their traffic in Servers > Tunnels, each in the audit record ([[Tunnels]]).
 
+## Done: 0.0.7
+
+The health panel: Servers > Health shows a server's load, memory, disks, failed units, journal errors,
+containers and certificates, read over SSH with standard commands, refreshed on demand or at an interval
+([[Health Panel]]).
+
 ## Next, towards 0.1.0
 
 | Step | What |

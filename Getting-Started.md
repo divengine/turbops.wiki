@@ -30,16 +30,16 @@ mkdir -p ~/.local/bin && cp turbops ~/.local/bin/    # to run it from anywhere
 **Windows** (PowerShell, in Windows Terminal)
 
 ```powershell
-Get-FileHash .\turbops-0.0.6-windows-x86_64.zip      # compare with its line in SHA256SUMS
-Expand-Archive .\turbops-0.0.6-windows-x86_64.zip -DestinationPath .
-cd .\turbops-0.0.6-windows-x86_64
+Get-FileHash .\turbops-0.0.7-windows-x86_64.zip      # compare with its line in SHA256SUMS
+Expand-Archive .\turbops-0.0.7-windows-x86_64.zip -DestinationPath .
+cd .\turbops-0.0.7-windows-x86_64
 .\turbops.exe --check
 ```
 
 `--check` loads the desktop, SSH and the console, then says `ok` and exits; it touches no folder. On Linux:
 
 ```text
-turbops 0.0.6: ok (Python 3.12.16, Linux; TurboFrame 0.7.0, AsyncSSH 2.25.0)
+turbops 0.0.7: ok (Python 3.12.16, Linux; TurboFrame 0.7.0, AsyncSSH 2.25.0)
 ```
 
 The executable is not signed yet: Windows may warn the first time ("More info", then "Run anyway").

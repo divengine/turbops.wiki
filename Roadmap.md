@@ -29,6 +29,11 @@ has the keyboard.
 Window > Dock list: the server list at the left edge, with Tile and Cascade beside it. Its place, docked or
 not, is kept for the next start.
 
+## On main, for the next release
+
+Tunnels: ports forwarded through a server (`ssh -L`, `ssh -R`), declared per host in the inventory, opened
+with its console, listed with their traffic in Servers > Tunnels, each in the audit record ([[Tunnels]]).
+
 ## Next, towards 0.1.0
 
 | Step | What |

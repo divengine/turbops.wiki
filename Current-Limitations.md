@@ -12,7 +12,8 @@ What Turbops 0.0.5 does not do yet. Some of it is planned ([[Roadmap]]); some is
 | Passwords and keyboard-interactive login | Not offered | Keys |
 | `~/.ssh/config` | Not read: user, port and key come from the inventory | Put them in the inventory |
 | Host certificates (`@cert-authority`) | Such a server is blocked | Trust its host key directly |
-| Agent forwarding, port forwarding, X11 forwarding | Not offered | |
+| Agent forwarding, X11 forwarding, dynamic forwarding (`ssh -D`) | Not offered | |
+| Port forwarding (`ssh -L`, `ssh -R`) | Declared per host in the inventory, opened with its console (next release) | [[Tunnels]] |
 | Copying files (SFTP, scp) | Not offered | `scp`/`rsync` from a console, or Midnight Commander's own SFTP link |
 | Reconnecting on its own | A lost session stays lost | Enter on the server again; `tmux` on the server keeps your work |
 

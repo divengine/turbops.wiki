@@ -10,6 +10,7 @@
 * [[Host Key Verification]]
 * [[Desktop and Windows]]
 * [[SSH Consoles]]
+* [[Tunnels]]
 * [[Practical Workflows]]
 * [[Nested Applications]]
 

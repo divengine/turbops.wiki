@@ -40,6 +40,8 @@ not replace them, wrap them or reimplement them.
   [[SSH Consoles#a-local-console]].
 - **Many windows**: Tile, Cascade, a window list (Alt+0), and the server list docked at the left edge, its place
   kept for the next start: [[Desktop and Windows]].
+- **Tunnels** (next release): ports forwarded through a server, as `ssh -L` and `ssh -R`, with their traffic in a window:
+  [[Tunnels]].
 - **Themes**: Options > Colors, kept for the next start: [[Desktop and Windows#colours-and-terminals]].
 - **Full-screen programs** over SSH: monitors, file managers, editors, other terminal desktops:
   [[Practical Workflows]].

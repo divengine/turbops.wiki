@@ -38,6 +38,7 @@ TURBOPS_HOME=/srv/ops/turbops turbops
 |---|---|---|
 | Name, address, port, user, description | Yes | Yes |
 | SSH agent, or a key file's path | Yes | Yes |
+| A password, asked each time (from 0.0.8) | Yes | `credential = "password:"` |
 | One key of the agent, by fingerprint | | `credential = "agent:SHA256:..."` |
 | Groups and profiles | | Yes |
 | Jump host | | Yes; connected through it from 0.0.8 ([[Jump Hosts]]) |
@@ -124,9 +125,10 @@ groups only name a profile.
 | `agent:` | Any key in the SSH agent (the default) |
 | `agent:SHA256:...` | One key in the agent, by its fingerprint as `ssh-add -l` shows it |
 | `file:PATH` | A private key file; `~` works. A passphrase is asked when needed |
+| `password:` | The server's password, asked each time you connect (coming in 0.0.8) |
 | `keyring:SERVICE/NAME` | The system keyring: accepted in the file, refused when connecting for now |
 
-A credential says where the key is, never what it is. Nothing opens the file or asks the agent until you
+A credential says where the key or password is, never what it is. Nothing opens the file or asks the agent until you
 connect.
 
 ## Errors in the file

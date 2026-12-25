@@ -52,12 +52,14 @@ Reconnect (Alt+R) an ended console in its place, and close every connection at o
 
 The command line: `turbops hosts list`, `show` and `check`, as text or JSON for scripts ([[Command Line]]).
 
+Passwords: `credential = "password:"`, asked each time and never kept ([[SSH Authentication]]).
+
 ## Next, towards 0.1.0
 
 | Step | What |
 |---|---|
 | Operations and results | Every action with its effect, confirmation, timeout, and an honest "unknown" result when a connection drops halfway |
-| Keyring credentials | Keys from the system keyring (optional) |
+| Keyring credentials | A password, or a key file's passphrase, from the system keyring (optional) |
 | Saved commands | Argument lists with a declared effect, previewed, confirmed and recorded |
 | Audit | Every operation recorded, `audit list --json`, retention |
 | Web mode | Turbops in a browser on the same machine, with SSH and local consoles off unless turned on |

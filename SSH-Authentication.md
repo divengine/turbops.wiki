@@ -1,7 +1,8 @@
 # SSH Authentication
 
-Turbops logs in with keys: the keys of your SSH agent, or a private key file. It never stores a key, a
-passphrase or a password, and it reads nothing of your SSH setup but the key you chose for the server.
+Turbops logs in with keys: the keys of your SSH agent, or a private key file; from 0.0.8 also with a password.
+It never stores a key, a passphrase or a password, and it reads nothing of your SSH setup but the credential you
+chose for the server.
 
 ## The choices
 
@@ -10,9 +11,10 @@ passphrase or a password, and it reads nothing of your SSH setup but the key you
 | SSH agent | `credential = "agent:"` (the default) | Any key the running agent holds |
 | (file only) | `credential = "agent:SHA256:..."` | Only the agent's key with that fingerprint, as `ssh-add -l` shows it |
 | Key file | `credential = "file:~/.ssh/id_ed25519"` | That private key file |
+| Password (coming in 0.0.8) | `credential = "password:"` | The server's password, asked each time you connect |
 
-`keyring:` credentials are accepted in the file but refused when you connect: keys in the system keyring are
-planned ([[Roadmap]]). Passwords are not supported.
+`keyring:` credentials are accepted in the file but refused when you connect: secrets in the system keyring are
+planned ([[Roadmap]]).
 
 ## The SSH agent
 
@@ -55,10 +57,22 @@ If the key has a passphrase, Turbops asks for it when you connect:
 The key formats are those AsyncSSH reads, among them OpenSSH's own (`-----BEGIN OPENSSH PRIVATE KEY-----`,
 including passphrase-protected Ed25519 keys) and PEM.
 
+## A password (coming in 0.0.8)
+
+Keys are safer, but a lab or local server may only have a user and password. Choose **Password** in the server
+dialog, or write `credential = "password:"` in the inventory: nothing goes after the colon, so the password is
+never in the file.
+
+- It is asked each time you connect, hidden, used for that one login and not kept.
+- It is sent only after the server showed the host key you trust ([[Host Key Verification]]): a server with
+  another key never gets it.
+- Both password and keyboard-interactive logins work, as most servers ask for passwords one of the two ways.
+- Behind [[Jump Hosts]], each hop with a password asks for its own.
+
 ## What Turbops sends, and what it does not
 
 - Only the keys you chose are offered. Default key files (`~/.ssh/id_*`) are not tried on their own.
-- No password, no keyboard-interactive login.
+- A password only for a server whose credential is `password:`, and only once its host key checked out.
 - `~/.ssh/config` is not read: user, port and key come from the inventory.
 - No agent forwarding, so a server cannot use your agent.
 - Logging in has 15 seconds, and opening the shell another 15.
@@ -75,6 +89,9 @@ Then put the public key on the server, with your usual means (`ssh-copy-id`, you
 `~/.ssh/authorized_keys` by hand). Turbops does not copy keys to servers.
 
 ## When the server refuses
+
+"The server refused the password for admin." means the user or the password is wrong, or the server does
+not allow password logins (`PasswordAuthentication no` in its `sshd_config`).
 
 "The server refused the key for admin." means the server did not accept any key offered for that user. Check
 the user in the dialog, that the public key is in that user's `~/.ssh/authorized_keys` on the server, and,

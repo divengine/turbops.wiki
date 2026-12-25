@@ -35,7 +35,7 @@ What Turbops 0.0.7 does not do yet. Some of it is planned ([[Roadmap]]); some is
 |---|---|
 | Command line for servers (list, check, with JSON) | Only `--version`, `--check`, `--home` today |
 | Saved commands, previewed and confirmed | Planned |
-| A full audit of every operation | Only the trust of host keys is recorded today |
+| A full audit of every operation | Recorded today: keys trusted and tunnels opened; from 0.0.8 also each connection, opened, closed or lost |
 
 ## Platforms and packaging
 

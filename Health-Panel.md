@@ -91,7 +91,8 @@ tls = [443, "mail.example.test:993"]
 ## What is kept
 
 Nothing. What the commands print is shown and then dropped: no file, no log, no audit record. The panel only
-reads, so it adds nothing to the audit record. Text from the server is cleaned of control characters before it
+reads, so its readings add nothing to the audit record. From 0.0.8, a connection the panel opens on its own is
+recorded like any other connection (when, which server, closed or lost), never what it read. Text from the server is cleaned of control characters before it
 is shown.
 
 Restarting a service and other actions from the panel are not there yet ([[Roadmap]]).

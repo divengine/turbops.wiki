@@ -48,7 +48,7 @@ chain. If any hop refuses, the hops already open are closed and a dialog says wh
 - The [[Health Panel]] reads the server through its jump hosts.
 - **Servers > Check host key** on a server behind a jump host logs in to the jump hosts first, checks the
   server's key through them, then closes them.
-- The audit record of a trusted key or an opened tunnel lists the jump hosts it went through.
+- The audit record of a connection, a trusted key or an opened tunnel lists the jump hosts it went through.
 
 ## The jump host must allow forwarding
 

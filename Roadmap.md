@@ -45,6 +45,9 @@ containers and certificates, read over SSH with standard commands, refreshed on 
 Jump hosts: servers reached through a bastion, each hop's key checked and each login signed from your machine,
 no agent forwarded ([[Jump Hosts]]).
 
+Connections in the audit record: each login attempt as `connection.open`, ended as closed, lost, or with the
+fixed reason it was not opened (a blocked key, a refused key, no answer in time). Never the server's own words.
+
 ## Next, towards 0.1.0
 
 | Step | What |

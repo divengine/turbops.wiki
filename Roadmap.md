@@ -50,12 +50,13 @@ fixed reason it was not opened (a blocked key, a refused key, no answer in time)
 
 Reconnect (Alt+R) an ended console in its place, and close every connection at once ([[SSH Consoles]]).
 
+The command line: `turbops hosts list`, `show` and `check`, as text or JSON for scripts ([[Command Line]]).
+
 ## Next, towards 0.1.0
 
 | Step | What |
 |---|---|
 | Operations and results | Every action with its effect, confirmation, timeout, and an honest "unknown" result when a connection drops halfway |
-| Command line | List and show hosts, check a host, with JSON output for scripts |
 | Keyring credentials | Keys from the system keyring (optional) |
 | Saved commands | Argument lists with a declared effect, previewed, confirmed and recorded |
 | Audit | Every operation recorded, `audit list --json`, retention |

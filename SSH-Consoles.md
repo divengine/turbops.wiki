@@ -16,6 +16,8 @@ Select a server in the list and press **Enter** (or **Servers > Connect**). In o
 3. **Login and shell**: each has 15 seconds.
 4. **Window**: it opens only once the shell is open. A refusal is said in a dialog and leaves no empty window.
 
+A server behind a bastion is reached through it, each hop checked the same way ([[Jump Hosts]], from 0.0.8).
+
 Each console is its own SSH connection. Open as many as you need, on the same server or others: one for a log,
 one for an editor, one for a shell.
 

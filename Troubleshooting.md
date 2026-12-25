@@ -36,7 +36,9 @@ Turbops's messages are fixed texts. Find yours below.
 | "Unknown server key" | First connection to this host and port | Compare the fingerprint, then type `yes` ([[Host Key Verification]]) |
 | STOP: changed, revoked, conflicting key | The server shows a key you did not trust | Find out why before anything else. If the server was reinstalled, remove the old key and trust the new one ([[Host Key Verification]]) |
 | "Lines of known_hosts not used (N): ..." | Lines Turbops cannot read in a known_hosts file | Fix or remove the lines named (file and line number) |
-| "Not yet": "... goes through ... Jump hosts come in a later version of Turbops." | The server has a `jump` setting | Not supported yet; connect from a host that reaches it ([[Practical Workflows]]) |
+| "Not yet": "... goes through ... Jump hosts come in a later version of Turbops." | The server has a `jump` setting, in 0.0.7 or earlier | Update to 0.0.8 when it is out ([[Jump Hosts]]), or connect from a host that reaches it ([[Practical Workflows]]) |
+| "The jump host did not open the way on: ..." | The jump host refuses forwarding (`AllowTcpForwarding no`) or cannot reach the next hop | Allow forwarding on the jump host, or check that it reaches the server's address and port ([[Jump Hosts]]) |
+| "...: its jump hosts are not all in the inventory." | A `jump` names a host that is missing or has problems | Fix `hosts.toml`, then Servers > Reload ([[Configuration]]) |
 | "The server and Turbops share no key exchange or host key algorithm." | A very old or unusual SSH server | Update the server's OpenSSH |
 
 ## Connecting

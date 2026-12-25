@@ -40,11 +40,15 @@ The health panel: Servers > Health shows a server's load, memory, disks, failed 
 containers and certificates, read over SSH with standard commands, refreshed on demand or at an interval
 ([[Health Panel]]).
 
+## On main, for 0.0.8
+
+Jump hosts: servers reached through a bastion, each hop's key checked and each login signed from your machine,
+no agent forwarded ([[Jump Hosts]]).
+
 ## Next, towards 0.1.0
 
 | Step | What |
 |---|---|
-| Jump hosts | Connect through a bastion; the final host's key is checked too; no agent forwarding |
 | Operations and results | Every action with its effect, confirmation, timeout, and an honest "unknown" result when a connection drops halfway |
 | Connections | Keep, close all, typed errors |
 | Command line | List and show hosts, check a host, with JSON output for scripts |

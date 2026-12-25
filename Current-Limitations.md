@@ -6,7 +6,7 @@ What Turbops 0.0.7 does not do yet. Some of it is planned ([[Roadmap]]); some is
 
 | Not yet | What happens | Instead, for now |
 |---|---|---|
-| Jump hosts (`jump` in the inventory) | The server is refused, saying why | Run Turbops on a host that reaches it ([[Practical Workflows]]) |
+| Jump hosts (`jump` in the inventory) | The server is refused, saying why | Coming in 0.0.8 ([[Jump Hosts]]); until then, run Turbops on a host that reaches it ([[Practical Workflows]]) |
 | Keys in the system keyring (`keyring:`) | Refused when connecting, saying why | The SSH agent or a key file |
 | Pageant on Windows | Not used as an agent | The OpenSSH Authentication Agent service, or a key file ([[SSH Authentication]]) |
 | Passwords and keyboard-interactive login | Not offered | Keys |

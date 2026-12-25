@@ -87,5 +87,5 @@ again. Each level frames the next, so give the outer console room: zoom it (`[â–
   reach the inner program, as in any nested terminal.
 - **Colours** are those of a 256-colour terminal at every level after the first.
 - **Speed** depends on the connections in between: every level adds its network round trip to each keystroke.
-- **This is not a jump host.** The inner Turbops makes its own connections; Turbops 0.0.1 does not connect
-  *through* a host on its own (jump hosts are planned: [[Roadmap]]).
+- **This is not a jump host.** The inner Turbops makes its own connections. To connect *through* a
+  host instead, see [[Jump Hosts]] (from 0.0.8).

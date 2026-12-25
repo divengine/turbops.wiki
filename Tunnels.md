@@ -86,5 +86,6 @@ written is not opened.
 ## Not yet
 
 - Opening or closing a tunnel without its console, or adding one from the desktop.
-- Through jump hosts (a host with `jump` is refused before connecting).
+- Through jump hosts in 0.0.7 (a host with `jump` is refused before connecting); from 0.0.8 they open on the final
+  connection ([[Jump Hosts]]).
 - Dynamic forwarding (`ssh -D`, SOCKS) and Unix sockets.

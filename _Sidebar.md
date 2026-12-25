@@ -10,6 +10,7 @@
 * [[Host Key Verification]]
 * [[Desktop and Windows]]
 * [[SSH Consoles]]
+* [[Jump Hosts]]
 * [[Tunnels]]
 * [[Health Panel]]
 * [[Practical Workflows]]

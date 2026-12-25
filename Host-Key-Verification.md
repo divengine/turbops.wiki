@@ -73,4 +73,5 @@ not used, and is reported with its file and line number (never its text) in the 
 ## Not yet
 
 - Host certificates (`@cert-authority`) are not checked: such a server is blocked.
-- Servers behind a jump host are not checked or connected ([[Current Limitations]]).
+- Servers behind a jump host are not checked or connected in 0.0.7. From 0.0.8 their keys are checked through the
+  jump host, the same way ([[Jump Hosts]]).

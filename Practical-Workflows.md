@@ -141,4 +141,4 @@ terminal; the admin host's Turbops is the same either way. Its keys never leave 
 forward agents. The servers behind it need not be reachable from your laptop at all.
 
 This is not a jump host: each connection from the admin host is made by the Turbops running there. Native jump
-hosts are planned ([[Current Limitations]]).
+hosts come in 0.0.8 ([[Jump Hosts]]).

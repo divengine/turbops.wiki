@@ -40,7 +40,7 @@ TURBOPS_HOME=/srv/ops/turbops turbops
 | SSH agent, or a key file's path | Yes | Yes |
 | One key of the agent, by fingerprint | | `credential = "agent:SHA256:..."` |
 | Groups and profiles | | Yes |
-| Jump host | | Accepted, but such a server is not connected yet |
+| Jump host | | Yes; connected through it from 0.0.8 ([[Jump Hosts]]) |
 | `keyring:` credential | | Accepted, but refused when connecting |
 
 ## The inventory

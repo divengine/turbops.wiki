@@ -12,6 +12,7 @@ All the keys of Turbops 0.0.7. **Help > Keys** shows the main ones inside Turbop
 | Alt+0 | The window list, the one on top first (in a console, after Ctrl+]) |
 | F6 | Brings up the next window |
 | Alt+L | Opens a local console: a shell on this machine |
+| Alt+R | Reconnects an ended console to its server, in the same window (coming in 0.0.8) |
 
 ## In the server list
 
@@ -59,6 +60,7 @@ All the keys of Turbops 0.0.7. **Help > Keys** shows the main ones inside Turbop
 | Servers > Check host key | Checks the selected server's key without logging in |
 | Servers > Health | The selected server's health (or the console's on top); Refresh, Every |
 | Servers > Tunnels | The open tunnels and their traffic; in it, Delete closes the selected one |
+| Servers > Close all connections | Ends every server session, tunnel and health window, after a question (coming in 0.0.8) |
 | Servers > List | Brings the server list back |
 | Servers > Reload | Reads the inventory file again |
 | Window > List | The window list, as Alt+0 |

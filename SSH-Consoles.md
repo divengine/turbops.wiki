@@ -92,6 +92,16 @@ window, with no SSH: no server, no key and nothing in the inventory.
 
 Turbops does not reconnect on its own. To start again, select the server and press Enter.
 
+## Reconnecting, and closing every connection (coming in 0.0.8)
+
+- **Servers > Reconnect (Alt+R)**, on a console whose session ended: the same server again, in the same window
+  place, size and number. It is an ordinary connection: the key is checked again (through the jump hosts too) and
+  the credential asked again. If it fails, a dialog says why and the ended console stays as it was. On a console
+  still connected it only says so.
+- **Servers > Close all connections** asks first, naming how many console sessions, tunnels and health windows are
+  open. Then it ends every server console's session (the windows stay, ready for Alt+R), closes every tunnel
+  (`keep` ones too) and closes the health windows with their own connections. Local consoles are not touched.
+
 ## What the program on the server cannot do
 
 The console keeps some things from the program it runs:

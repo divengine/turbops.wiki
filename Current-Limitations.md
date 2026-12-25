@@ -16,7 +16,7 @@ What Turbops 0.0.7 does not do yet. Some of it is planned ([[Roadmap]]); some is
 | Port forwarding (`ssh -L`, `ssh -R`) | Declared per host in the inventory, opened with its console (since 0.0.6) | [[Tunnels]] |
 | Copying files (SFTP, scp) | Not offered | `scp`/`rsync` from a console, or Midnight Commander's own SFTP link |
 | Actions from the health panel (restart a service) | The panel only reads (since 0.0.7) | A console |
-| Reconnecting on its own | A lost session stays lost | Enter on the server again; `tmux` on the server keeps your work |
+| Reconnecting on its own | A lost session stays lost; Turbops never logs in again without you asking | Enter on the server again, or from 0.0.8 Alt+R in the ended console ([[SSH Consoles]]); `tmux` on the server keeps your work |
 
 ## The desktop
 

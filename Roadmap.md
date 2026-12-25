@@ -48,12 +48,13 @@ no agent forwarded ([[Jump Hosts]]).
 Connections in the audit record: each login attempt as `connection.open`, ended as closed, lost, or with the
 fixed reason it was not opened (a blocked key, a refused key, no answer in time). Never the server's own words.
 
+Reconnect (Alt+R) an ended console in its place, and close every connection at once ([[SSH Consoles]]).
+
 ## Next, towards 0.1.0
 
 | Step | What |
 |---|---|
 | Operations and results | Every action with its effect, confirmation, timeout, and an honest "unknown" result when a connection drops halfway |
-| Connections | Keep, close all, typed errors |
 | Command line | List and show hosts, check a host, with JSON output for scripts |
 | Keyring credentials | Keys from the system keyring (optional) |
 | Saved commands | Argument lists with a declared effect, previewed, confirmed and recorded |

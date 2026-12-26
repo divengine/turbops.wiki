@@ -1,6 +1,6 @@
 # Command Line
 
-> Coming in Turbops 0.0.8. Turbops 0.0.7 has only `--version`, `--check` and `--home`.
+> Since Turbops 0.0.8. Earlier versions have only `--version`, `--check` and `--home`.
 
 Besides opening the desktop, `turbops` answers a few questions about your servers from the command line, as
 text for you or as JSON for scripts. Nothing here changes a file, trusts a key, or opens a shell.

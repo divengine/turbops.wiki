@@ -1,7 +1,6 @@
 # Audit Record
 
-**Coming in Turbops 0.0.8** for everything below; Turbops 0.0.7 records the keys you trust and the tunnels you
-open.
+> Since Turbops 0.0.8. Before, only the keys you trusted and the tunnels you opened were recorded.
 
 Turbops keeps a record of what it did on your servers and to your inventory, in `turbops.db` in its folder
 ([[Configuration]]). It is local, readable only by you, and it holds no secrets and no free text: every field

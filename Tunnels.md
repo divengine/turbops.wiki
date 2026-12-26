@@ -83,9 +83,9 @@ ports, whether it is loopback and whether it keeps. Addresses are not recorded. 
 closes: closed, could not listen, the connection was lost, or not confirmed. A tunnel whose record cannot be
 written is not opened.
 
+A server behind [[Jump Hosts]] opens its tunnels on its own connection, at the end of the chain (since 0.0.8).
+
 ## Not yet
 
 - Opening or closing a tunnel without its console, or adding one from the desktop.
-- Through jump hosts in 0.0.7 (a host with `jump` is refused before connecting); from 0.0.8 they open on the final
-  connection ([[Jump Hosts]]).
 - Dynamic forwarding (`ssh -D`, SOCKS) and Unix sockets.

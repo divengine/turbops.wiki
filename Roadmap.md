@@ -40,7 +40,7 @@ The health panel: Servers > Health shows a server's load, memory, disks, failed 
 containers and certificates, read over SSH with standard commands, refreshed on demand or at an interval
 ([[Health Panel]]).
 
-## On main, for 0.0.8
+## Done: 0.0.8
 
 Jump hosts: servers reached through a bastion, each hop's key checked and each login signed from your machine,
 no agent forwarded ([[Jump Hosts]]).

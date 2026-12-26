@@ -1,6 +1,6 @@
 # Jump Hosts
 
-> Coming in Turbops 0.0.8 (merged into the repository's main branch; not in a release yet).
+> Since Turbops 0.0.8.
 
 Some servers can only be reached through another one: a bastion, or a gateway into a private network. Name that
 host in the server's `jump` setting and Turbops goes through it, as `ssh -J` does.

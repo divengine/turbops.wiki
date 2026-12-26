@@ -26,14 +26,15 @@ not replace them, wrap them or reimplement them.
   terminal runs in a Turbops console, and that includes other TurboFrame desktops and Turbops itself
   ([[Nested Applications]]).
 
-## What it does today (0.0.7)
+## What it does today (0.0.8)
 
 - **A list of your servers** from one small TOML file, edited in a dialog or by hand: [[Server Management]],
   [[Configuration]].
 - **Host keys checked first.** A new key is trusted only when you type `yes`, and the trust is recorded first;
   a changed, revoked or conflicting key blocks the connection: [[Host Key Verification]].
-- **Key-based login**: the SSH agent or a key file; a locked key's passphrase is asked when needed and never
-  kept: [[SSH Authentication]].
+- **Login with keys, a password or the system keyring**: the SSH agent or a key file, a password asked each time,
+  or a secret read from the keyring; nothing is kept: [[SSH Authentication]].
+- **Jump hosts**: servers behind a bastion, each hop's key checked, no agent forwarded: [[Jump Hosts]].
 - **SSH consoles in windows**: several at once, on the same server or others, with history, selection and
   copy, and resizing that the server follows: [[SSH Consoles]], [[Desktop and Windows]].
 - **Local consoles**: a shell on your own machine next to the server consoles (Alt+L):
@@ -44,8 +45,10 @@ not replace them, wrap them or reimplement them.
   [[Tunnels]].
 - **A health panel**: a server's load, memory, disks, failed units, journal errors, containers and
   certificates, read with standard commands and nothing installed: [[Health Panel]].
-- **Saved commands** (coming in 0.0.8): declared in the inventory with their effect, shown before they run,
-  confirmed as their effect asks, each in the audit record: [[Saved Commands]].
+- **Saved commands**: declared in the inventory with their effect, shown before they run, confirmed as their
+  effect asks, run apart or typed in a console: [[Saved Commands]].
+- **An audit record** of every operation, with no secrets, and a command line for scripts: [[Audit Record]],
+  [[Command Line]].
 - **Themes**: Options > Colors, kept for the next start: [[Desktop and Windows#colours-and-terminals]].
 - **Full-screen programs** over SSH: monitors, file managers, editors, other terminal desktops:
   [[Practical Workflows]].

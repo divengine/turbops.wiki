@@ -36,7 +36,7 @@ Turbops's messages are fixed texts. Find yours below.
 | "Unknown server key" | First connection to this host and port | Compare the fingerprint, then type `yes` ([[Host Key Verification]]) |
 | STOP: changed, revoked, conflicting key | The server shows a key you did not trust | Find out why before anything else. If the server was reinstalled, remove the old key and trust the new one ([[Host Key Verification]]) |
 | "Lines of known_hosts not used (N): ..." | Lines Turbops cannot read in a known_hosts file | Fix or remove the lines named (file and line number) |
-| "Not yet": "... goes through ... Jump hosts come in a later version of Turbops." | The server has a `jump` setting, in 0.0.7 or earlier | Update to 0.0.8 when it is out ([[Jump Hosts]]), or connect from a host that reaches it ([[Practical Workflows]]) |
+| "Not yet": "... goes through ... Jump hosts come in a later version of Turbops." | The server has a `jump` setting, in 0.0.7 or earlier | Update to 0.0.8 or later ([[Jump Hosts]]), or connect from a host that reaches it ([[Practical Workflows]]) |
 | "The jump host did not open the way on: ..." | The jump host refuses forwarding (`AllowTcpForwarding no`) or cannot reach the next hop | Allow forwarding on the jump host, or check that it reaches the server's address and port ([[Jump Hosts]]) |
 | "...: its jump hosts are not all in the inventory." | A `jump` names a host that is missing or has problems | Fix `hosts.toml`, then Servers > Reload ([[Configuration]]) |
 | "The server and Turbops share no key exchange or host key algorithm." | A very old or unusual SSH server | Update the server's OpenSSH |
@@ -56,12 +56,12 @@ Turbops's messages are fixed texts. Find yours below.
 | "The server refused the key for USER." | The key is not authorized for that user | Check the user, and that the public key is in that user's `~/.ssh/authorized_keys` on the server |
 | "The server refused to open a shell." | The account has no shell, or the server forbids it | Check the account on the server |
 | "The server showed another host key than the one just checked. Not connected." | The key changed between the check and the login | Connect again; if it repeats, treat it as a changed key |
-| "Not yet": "... logs in with a keyring credential ..." | Turbops 0.0.7 does not read the keyring | Use the agent or a key file, or 0.0.8 |
-| "No system keyring is available here ..." (from 0.0.8) | No Secret Service runs (Linux), or none is reachable | Start GNOME Keyring or KWallet in your session, or use another credential |
-| "The system keyring is locked, and was not unlocked." (from 0.0.8) | You dismissed the unlock prompt | Connect again and unlock it |
-| "The system keyring did not answer within 60 seconds." (from 0.0.8) | The unlock prompt waited, or the keyring is stuck | Connect again; restart the keyring service if it repeats |
-| "The system keyring holds no secret for service ... and name ..." (from 0.0.8) | Nothing stored under that name, or a typo | `keyring set SERVICE NAME`, or fix the entry in the server dialog |
-| "The passphrase in the system keyring is not the key file's." (from 0.0.8) | The stored secret is wrong, or `key` points at another file | Store the right passphrase again |
+| "Not yet": "... logs in with a keyring credential ..." | Turbops 0.0.7 or earlier does not read the keyring | Update to 0.0.8 or later ([[SSH Authentication]]) |
+| "No system keyring is available here ..." (since 0.0.8) | No Secret Service runs (Linux), or none is reachable | Start GNOME Keyring or KWallet in your session, or use another credential |
+| "The system keyring is locked, and was not unlocked." (since 0.0.8) | You dismissed the unlock prompt | Connect again and unlock it |
+| "The system keyring did not answer within 60 seconds." (since 0.0.8) | The unlock prompt waited, or the keyring is stuck | Connect again; restart the keyring service if it repeats |
+| "The system keyring holds no secret for service ... and name ..." (since 0.0.8) | Nothing stored under that name, or a typo | `keyring set SERVICE NAME`, or fix the entry in the server dialog |
+| "The passphrase in the system keyring is not the key file's." (since 0.0.8) | The stored secret is wrong, or `key` points at another file | Store the right passphrase again |
 
 ## In a console
 

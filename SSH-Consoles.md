@@ -16,7 +16,7 @@ Select a server in the list and press **Enter** (or **Servers > Connect**). In o
 3. **Login and shell**: each has 15 seconds.
 4. **Window**: it opens only once the shell is open. A refusal is said in a dialog and leaves no empty window.
 
-A server behind a bastion is reached through it, each hop checked the same way ([[Jump Hosts]], from 0.0.8).
+A server behind a bastion is reached through it, each hop checked the same way ([[Jump Hosts]], since 0.0.8).
 
 Each console is its own SSH connection. Open as many as you need, on the same server or others: one for a log,
 one for an editor, one for a shell.
@@ -92,7 +92,7 @@ window, with no SSH: no server, no key and nothing in the inventory.
 
 Turbops does not reconnect on its own. To start again, select the server and press Enter.
 
-## Reconnecting, and closing every connection (coming in 0.0.8)
+## Reconnecting, and closing every connection (since 0.0.8)
 
 - **Servers > Reconnect (Alt+R)**, on a console whose session ended: the same server again, in the same window
   place, size and number. It is an ordinary connection: the key is checked again (through the jump hosts too) and

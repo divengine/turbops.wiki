@@ -1,22 +1,19 @@
 # Current Limitations
 
-What Turbops 0.0.7 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
+What Turbops 0.0.8 does not do yet. Some of it is planned ([[Roadmap]]); some is left out on purpose.
 
 ## Connecting
 
 | Not yet | What happens | Instead, for now |
 |---|---|---|
-| Jump hosts (`jump` in the inventory) | The server is refused, saying why | Coming in 0.0.8 ([[Jump Hosts]]); until then, run Turbops on a host that reaches it ([[Practical Workflows]]) |
-| Secrets in the system keyring (`keyring:`) | Refused when connecting in 0.0.7, saying why | Coming in 0.0.8 ([[SSH Authentication]]); until then, the SSH agent or a key file |
 | Pageant on Windows | Not used as an agent | The OpenSSH Authentication Agent service, or a key file ([[SSH Authentication]]) |
-| Passwords and keyboard-interactive login | Not offered in 0.0.7 | Coming in 0.0.8, asked each time ([[SSH Authentication]]); until then, keys |
 | `~/.ssh/config` | Not read: user, port and key come from the inventory | Put them in the inventory |
 | Host certificates (`@cert-authority`) | Such a server is blocked | Trust its host key directly |
 | Agent forwarding, X11 forwarding, dynamic forwarding (`ssh -D`) | Not offered | |
 | Port forwarding (`ssh -L`, `ssh -R`) | Declared per host in the inventory, opened with its console (since 0.0.6) | [[Tunnels]] |
 | Copying files (SFTP, scp) | Not offered | `scp`/`rsync` from a console, or Midnight Commander's own SFTP link |
 | Actions from the health panel (restart a service) | The panel only reads (since 0.0.7) | A console |
-| Reconnecting on its own | A lost session stays lost; Turbops never logs in again without you asking | Enter on the server again, or from 0.0.8 Alt+R in the ended console ([[SSH Consoles]]); `tmux` on the server keeps your work |
+| Reconnecting on its own | A lost session stays lost; Turbops never logs in again without you asking | Enter on the server again, or Alt+R in the ended console ([[SSH Consoles]]); `tmux` on the server keeps your work |
 
 ## The desktop
 
@@ -33,9 +30,9 @@ What Turbops 0.0.7 does not do yet. Some of it is planned ([[Roadmap]]); some is
 
 | Not yet | Notes |
 |---|---|
-| Command line for servers (list, check, with JSON) | Only `--version`, `--check`, `--home` in 0.0.7; `turbops hosts list`, `show` and `check` coming in 0.0.8 ([[Command Line]]) |
-| Saved commands, previewed and confirmed | Coming in 0.0.8: run apart, or typed in a console without Enter ([[Saved Commands]]) |
-| A full audit of every operation | Recorded today: keys trusted and tunnels opened; coming in 0.0.8: each connection, saved command and inventory change, `turbops audit list` and a 365-day retention ([[Audit Record]]) |
+| Running saved commands from the command line | `turbops hosts show` lists them; they run from the desktop ([[Saved Commands]]) |
+| Arguments asked when a saved command runs, or one command on several servers at once | A saved command runs as written, on one server |
+| Editing `hosts.toml` by hand, in the audit record | Only the server dialog's changes are recorded ([[Audit Record]]) |
 
 ## Platforms and packaging
 

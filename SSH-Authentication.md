@@ -1,6 +1,6 @@
 # SSH Authentication
 
-Turbops logs in with keys: the keys of your SSH agent, or a private key file; from 0.0.8 also with a password, or with a secret from the system keyring.
+Turbops logs in with keys: the keys of your SSH agent, or a private key file; since 0.0.8 also with a password, or with a secret from the system keyring.
 It never stores a key, a passphrase or a password, and it reads nothing of your SSH setup but the credential you
 chose for the server.
 
@@ -11,9 +11,9 @@ chose for the server.
 | SSH agent | `credential = "agent:"` (the default) | Any key the running agent holds |
 | (file only) | `credential = "agent:SHA256:..."` | Only the agent's key with that fingerprint, as `ssh-add -l` shows it |
 | Key file | `credential = "file:~/.ssh/id_ed25519"` | That private key file |
-| Password (coming in 0.0.8) | `credential = "password:"` | The server's password, asked each time you connect |
-| Keyring (coming in 0.0.8) | `credential = "keyring:SERVICE/NAME"` | The server's password, read from the system keyring |
-| Keyring and key file (coming in 0.0.8) | `credential = "keyring:SERVICE/NAME"` and `key = "PATH"` | That key file, its passphrase read from the system keyring |
+| Password (since 0.0.8) | `credential = "password:"` | The server's password, asked each time you connect |
+| Keyring (since 0.0.8) | `credential = "keyring:SERVICE/NAME"` | The server's password, read from the system keyring |
+| Keyring and key file (since 0.0.8) | `credential = "keyring:SERVICE/NAME"` and `key = "PATH"` | That key file, its passphrase read from the system keyring |
 
 ## The SSH agent
 
@@ -56,7 +56,7 @@ If the key has a passphrase, Turbops asks for it when you connect:
 The key formats are those AsyncSSH reads, among them OpenSSH's own (`-----BEGIN OPENSSH PRIVATE KEY-----`,
 including passphrase-protected Ed25519 keys) and PEM.
 
-## A password (coming in 0.0.8)
+## A password (since 0.0.8)
 
 Keys are safer, but a lab or local server may only have a user and password. Choose **Password** in the server
 dialog, or write `credential = "password:"` in the inventory: nothing goes after the colon, so the password is
@@ -68,7 +68,7 @@ never in the file.
 - Both password and keyboard-interactive logins work, as most servers ask for passwords one of the two ways.
 - Behind [[Jump Hosts]], each hop with a password asks for its own.
 
-## The system keyring (coming in 0.0.8)
+## The system keyring (since 0.0.8)
 
 To log in without typing, keep the password, or a key file's passphrase, in your system's keyring: on Linux the
 Secret Service (GNOME Keyring, KWallet), on Windows the Credential Manager. Turbops reads it and never writes

@@ -1,6 +1,6 @@
 # Saved Commands
 
-**Coming in 0.0.8.** Commands you run often on your servers, declared once in `hosts.toml` and run from the
+**Since 0.0.8.** Commands you run often on your servers, declared once in `hosts.toml` and run from the
 desktop, run apart or typed in the server's console, each one after the question its effect asks for, each one
 in the audit record.
 

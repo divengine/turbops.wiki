@@ -88,4 +88,4 @@ again. Each level frames the next, so give the outer console room: zoom it (`[â–
 - **Colours** are those of a 256-colour terminal at every level after the first.
 - **Speed** depends on the connections in between: every level adds its network round trip to each keystroke.
 - **This is not a jump host.** The inner Turbops makes its own connections. To connect *through* a
-  host instead, see [[Jump Hosts]] (from 0.0.8).
+  host instead, see [[Jump Hosts]] (since 0.0.8).

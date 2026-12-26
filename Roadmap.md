@@ -57,12 +57,14 @@ Passwords: `credential = "password:"`, asked each time and never kept ([[SSH Aut
 The system keyring: `credential = "keyring:SERVICE/NAME"`, a password, or with `key = PATH` a key file's
 passphrase, read from the keyring and never written ([[SSH Authentication]]).
 
+Operations and saved commands: commands declared in the inventory with their effect, shown before they run,
+confirmed as their effect asks, with an honest "unknown" result, each in the audit record ([[Saved Commands]]).
+
 ## Next, towards 0.1.0
 
 | Step | What |
 |---|---|
-| Operations and results | Every action with its effect, confirmation, timeout, and an honest "unknown" result when a connection drops halfway |
-| Saved commands | Argument lists with a declared effect, previewed, confirmed and recorded |
+| Saved commands in a console | A saved command sent into an open console, previewed, confirmed and recorded |
 | Audit | Every operation recorded, `audit list --json`, retention |
 | Web mode | Turbops in a browser on the same machine, with SSH and local consoles off unless turned on |
 | Speed under load | Measured by hand |

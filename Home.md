@@ -44,6 +44,8 @@ not replace them, wrap them or reimplement them.
   [[Tunnels]].
 - **A health panel**: a server's load, memory, disks, failed units, journal errors, containers and
   certificates, read with standard commands and nothing installed: [[Health Panel]].
+- **Saved commands** (coming in 0.0.8): declared in the inventory with their effect, shown before they run,
+  confirmed as their effect asks, each in the audit record: [[Saved Commands]].
 - **Themes**: Options > Colors, kept for the next start: [[Desktop and Windows#colours-and-terminals]].
 - **Full-screen programs** over SSH: monitors, file managers, editors, other terminal desktops:
   [[Practical Workflows]].

@@ -14,7 +14,7 @@ turbops [--home FOLDER] hosts check ID [--json]
 | Command | Does | Network |
 |---|---|---|
 | `hosts list` | Every host in the inventory, with its profile applied | none |
-| `hosts show ID` | One host, with where each setting came from and the jump hosts it goes through | none |
+| `hosts show ID` | One host, with where each setting came from, the jump hosts it goes through and its saved commands ([[Saved Commands]]) | none |
 | `hosts check ID` | Asks the server for its host key and compares it with known_hosts | yes |
 
 These commands never create Turbops's folder or the inventory.

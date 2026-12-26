@@ -34,8 +34,8 @@ What Turbops 0.0.7 does not do yet. Some of it is planned ([[Roadmap]]); some is
 | Not yet | Notes |
 |---|---|
 | Command line for servers (list, check, with JSON) | Only `--version`, `--check`, `--home` in 0.0.7; `turbops hosts list`, `show` and `check` coming in 0.0.8 ([[Command Line]]) |
-| Saved commands, previewed and confirmed | Planned |
-| A full audit of every operation | Recorded today: keys trusted and tunnels opened; from 0.0.8 also each connection, opened, closed or lost |
+| Saved commands, previewed and confirmed | Coming in 0.0.8, run apart from the desktop ([[Saved Commands]]); sending one into a console is planned |
+| A full audit of every operation | Recorded today: keys trusted and tunnels opened; from 0.0.8 also each connection, opened, closed or lost, and each saved command run |
 
 ## Platforms and packaging
 

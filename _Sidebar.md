@@ -13,6 +13,7 @@
 * [[Jump Hosts]]
 * [[Tunnels]]
 * [[Health Panel]]
+* [[Saved Commands]]
 * [[Practical Workflows]]
 * [[Nested Applications]]
 

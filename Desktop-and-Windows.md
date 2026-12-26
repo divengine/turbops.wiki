@@ -22,6 +22,7 @@ between. If you have used Turbo Pascal, Midnight Commander or any Turbo Vision p
 | | Add (Ins), Edit (F4), Remove (Del) | Changes the inventory ([[Server Management]]) |
 | | Check host key | Checks the selected server's key without logging in |
 | | Health | The selected server's health, only read ([[Health Panel]]) |
+| | Saved commands (from 0.0.8) | The server's saved commands from `hosts.toml`; runs one after the question its effect asks ([[Saved Commands]]) |
 | | Tunnels | The open tunnels and their traffic; closes them ([[Tunnels]]) |
 | | List | Brings the server list back |
 | | Reload | Reads the inventory file again |

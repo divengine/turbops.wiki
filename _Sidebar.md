@@ -22,6 +22,7 @@
 * [[Command Line]]
 * [[Keyboard Shortcuts]]
 * [[Configuration]]
+* [[Audit Record]]
 * [[Architecture]]
 * [[Troubleshooting]]
 * [[Current Limitations]]

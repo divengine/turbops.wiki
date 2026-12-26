@@ -9,6 +9,7 @@ text for you or as JSON for scripts. Nothing here changes a file, trusts a key, 
 turbops [--home FOLDER] hosts list [--json]
 turbops [--home FOLDER] hosts show ID [--json]
 turbops [--home FOLDER] hosts check ID [--json]
+turbops [--home FOLDER] audit list [--host ID] [--operation OP] [--result RESULT] [--since DATE] [--limit N | --all] [--json]
 ```
 
 | Command | Does | Network |
@@ -16,8 +17,9 @@ turbops [--home FOLDER] hosts check ID [--json]
 | `hosts list` | Every host in the inventory, with its profile applied | none |
 | `hosts show ID` | One host, with where each setting came from, the jump hosts it goes through and its saved commands ([[Saved Commands]]) | none |
 | `hosts check ID` | Asks the server for its host key and compares it with known_hosts | yes |
+| `audit list` | The newest records of the audit record, with filters ([[Audit Record]]) | none |
 
-These commands never create Turbops's folder or the inventory.
+These commands never create Turbops's folder, the inventory or the audit database.
 
 ## Checking a host key
 

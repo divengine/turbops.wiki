@@ -20,8 +20,8 @@ server list's title shows it too.
 | `hosts.toml` | The inventory: your servers, groups and profiles | You, and the server dialog |
 | `hosts.toml.bak` | The inventory before the dialog's last save | The server dialog |
 | `known_hosts` | Host keys you trusted in Turbops, in OpenSSH's format | Turbops, when you type `yes` |
-| `turbops.db` | The audit table: each key trusted, each tunnel opened and, from 0.0.8, each connection and each saved command run | Turbops |
-| `settings.json` | The theme and colour depth (since 0.0.2); since 0.0.5 also the server list's place: docked and its width, or where it was | Options > Colors, when you press OK; on exit (the list's place) |
+| `turbops.db` | The audit table: each key trusted, each tunnel opened and, from 0.0.8, each connection, saved command and inventory change ([[Audit Record]]) | Turbops |
+| `settings.json` | The theme and colour depth (since 0.0.2); since 0.0.5 also the server list's place: docked and its width, or where it was; from 0.0.8, `audit_days` if you add it ([[Audit Record]]) | Options > Colors, when you press OK; on exit (the list's place) |
 
 Turbops also reads `~/.ssh/known_hosts` and never writes it. It does not read `~/.ssh/config`.
 

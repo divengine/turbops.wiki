@@ -61,11 +61,13 @@ Operations and saved commands: commands declared in the inventory with their eff
 confirmed as their effect asks, run apart with an honest "unknown" result or typed in a console without Enter,
 each in the audit record ([[Saved Commands]]).
 
+The audit record: every operation, inventory changes included, `turbops audit list` with filters and JSON,
+365 days kept unless `audit_days` says otherwise, and a leak test in CI ([[Audit Record]]).
+
 ## Next, towards 0.1.0
 
 | Step | What |
 |---|---|
-| Audit | Every operation recorded, `audit list --json`, retention |
 | Web mode | Turbops in a browser on the same machine, with SSH and local consoles off unless turned on |
 | Speed under load | Measured by hand |
 | Packaging and wiki for 0.1.0 | Acceptance by a person on Linux and Windows, native and web |

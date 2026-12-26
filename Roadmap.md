@@ -58,13 +58,13 @@ The system keyring: `credential = "keyring:SERVICE/NAME"`, a password, or with `
 passphrase, read from the keyring and never written ([[SSH Authentication]]).
 
 Operations and saved commands: commands declared in the inventory with their effect, shown before they run,
-confirmed as their effect asks, with an honest "unknown" result, each in the audit record ([[Saved Commands]]).
+confirmed as their effect asks, run apart with an honest "unknown" result or typed in a console without Enter,
+each in the audit record ([[Saved Commands]]).
 
 ## Next, towards 0.1.0
 
 | Step | What |
 |---|---|
-| Saved commands in a console | A saved command sent into an open console, previewed, confirmed and recorded |
 | Audit | Every operation recorded, `audit list --json`, retention |
 | Web mode | Turbops in a browser on the same machine, with SSH and local consoles off unless turned on |
 | Speed under load | Measured by hand |

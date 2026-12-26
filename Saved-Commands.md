@@ -1,7 +1,8 @@
 # Saved Commands
 
 **Coming in 0.0.8.** Commands you run often on your servers, declared once in `hosts.toml` and run from the
-desktop, each one after the question its effect asks for, each one in the audit record.
+desktop, run apart or typed in the server's console, each one after the question its effect asks for, each one
+in the audit record.
 
 ## Declaring them
 
@@ -67,6 +68,16 @@ connection of the server's open console, or logs in on its own (host key, creden
 console) and logs out when it ends. The window shows the result and the output, as plain text: terminal colours
 and other control sequences are dropped.
 
+## Typing one in the console
+
+**Type in console**, next to Run, types the command in the server's open console and **does not press Enter**.
+You see the line at the prompt, and run it with Enter, change it first, or clear it. It asks the same question
+as Run, since your Enter will run it. Open the server's console first (Enter in the server list); without one,
+nothing is typed.
+
+Turbops cannot tell what is in the console at that moment: the shell's prompt, or an editor, a pager or a
+command still running. Without Enter, whatever the line lands in, nothing runs until you press it.
+
 ## Results
 
 | You see | Means |
@@ -83,11 +94,11 @@ commands are still running.
 ## What is recorded
 
 Each run is in the audit record (`turbops.db`): the server, the command's id, its declared effect and its
-result, with the exit status, the signal or the seconds. **Never the command's words or its output.** A
-`change` or a `destroy` whose record cannot be written is not run.
+result, with the exit status, the signal or the seconds. A command typed in a console is recorded as typed, never
+as run: what happens after your Enter is not recorded. **Never the command's words or its output.** A
+`change` or a `destroy` whose record cannot be written is not run, and not typed.
 
 ## Not yet
 
 - The command line lists a server's saved commands (`turbops hosts show`, [[Command Line]]) but does not run them.
-- Sending a saved command into an open console is planned ([[Roadmap]]).
 - No questions for arguments when it runs, and no running on several servers at once.

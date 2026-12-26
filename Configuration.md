@@ -42,7 +42,7 @@ TURBOPS_HOME=/srv/ops/turbops turbops
 | One key of the agent, by fingerprint | | `credential = "agent:SHA256:..."` |
 | Groups and profiles | | Yes |
 | Jump host | | Yes; connected through it from 0.0.8 ([[Jump Hosts]]) |
-| `keyring:` credential | | Accepted, but refused when connecting |
+| A password or a key file's passphrase from the system keyring (from 0.0.8) | Yes | `credential = "keyring:SERVICE/NAME"`, and `key = "PATH"` for a passphrase |
 
 ## The inventory
 
@@ -126,7 +126,10 @@ groups only name a profile.
 | `agent:SHA256:...` | One key in the agent, by its fingerprint as `ssh-add -l` shows it |
 | `file:PATH` | A private key file; `~` works. A passphrase is asked when needed |
 | `password:` | The server's password, asked each time you connect (coming in 0.0.8) |
-| `keyring:SERVICE/NAME` | The system keyring: accepted in the file, refused when connecting for now |
+| `keyring:SERVICE/NAME` | The server's password from the system keyring; with `key = PATH`, that key file's passphrase (coming in 0.0.8, [[SSH Authentication]]) |
+
+`key` is a setting of its own, used only with a `keyring:` credential, and a profile can give it like any other
+setting.
 
 A credential says where the key or password is, never what it is. Nothing opens the file or asks the agent until you
 connect.

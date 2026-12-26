@@ -1,6 +1,6 @@
 # SSH Authentication
 
-Turbops logs in with keys: the keys of your SSH agent, or a private key file; from 0.0.8 also with a password.
+Turbops logs in with keys: the keys of your SSH agent, or a private key file; from 0.0.8 also with a password, or with a secret from the system keyring.
 It never stores a key, a passphrase or a password, and it reads nothing of your SSH setup but the credential you
 chose for the server.
 
@@ -12,9 +12,8 @@ chose for the server.
 | (file only) | `credential = "agent:SHA256:..."` | Only the agent's key with that fingerprint, as `ssh-add -l` shows it |
 | Key file | `credential = "file:~/.ssh/id_ed25519"` | That private key file |
 | Password (coming in 0.0.8) | `credential = "password:"` | The server's password, asked each time you connect |
-
-`keyring:` credentials are accepted in the file but refused when you connect: secrets in the system keyring are
-planned ([[Roadmap]]).
+| Keyring (coming in 0.0.8) | `credential = "keyring:SERVICE/NAME"` | The server's password, read from the system keyring |
+| Keyring and key file (coming in 0.0.8) | `credential = "keyring:SERVICE/NAME"` and `key = "PATH"` | That key file, its passphrase read from the system keyring |
 
 ## The SSH agent
 
@@ -69,10 +68,48 @@ never in the file.
 - Both password and keyboard-interactive logins work, as most servers ask for passwords one of the two ways.
 - Behind [[Jump Hosts]], each hop with a password asks for its own.
 
+## The system keyring (coming in 0.0.8)
+
+To log in without typing, keep the password, or a key file's passphrase, in your system's keyring: on Linux the
+Secret Service (GNOME Keyring, KWallet), on Windows the Credential Manager. Turbops reads it and never writes
+it, so you store the secret yourself, under a service and a name of your choice. With the `keyring` command
+(from the Python package of that name), or your system's own tool:
+
+```text
+keyring set turbops lab-root        # asks the secret, hidden
+```
+
+Then choose **Keyring** in the server dialog and write `turbops/lab-root` as the entry, or in the inventory:
+
+```toml
+[hosts.lab]
+address = "192.168.1.20"
+user = "root"
+credential = "keyring:turbops/lab-root"     # the password
+
+[hosts.app]
+address = "app.example.test"
+user = "deploy"
+credential = "keyring:turbops/deploy-key"
+key = "~/.ssh/deploy_ed25519"               # the keyring holds this key file's passphrase
+```
+
+In the dialog, a key file next to **Keyring** means the keyring holds that file's passphrase.
+
+- The secret is read when you connect, used for that one login and dropped. It never appears in a message or
+  in the audit record.
+- The keyring may ask you to unlock it first; it has 60 seconds to answer.
+- A password from the keyring, like a typed one, is sent only after the host key checked out.
+- When there is no keyring, it is locked, it holds nothing under that name, or the passphrase is not the key
+  file's, the connection is refused, saying which ([[Troubleshooting]]).
+- It works on each hop behind [[Jump Hosts]], in the [[Health Panel]], for [[Tunnels]] and in
+  `turbops hosts check` ([[Command Line]]).
+
 ## What Turbops sends, and what it does not
 
 - Only the keys you chose are offered. Default key files (`~/.ssh/id_*`) are not tried on their own.
-- A password only for a server whose credential is `password:`, and only once its host key checked out.
+- A password only for a server whose credential is `password:` or a `keyring:` password, and only once its host key
+  checked out.
 - `~/.ssh/config` is not read: user, port and key come from the inventory.
 - No agent forwarding, so a server cannot use your agent.
 - Logging in has 15 seconds, and opening the shell another 15.

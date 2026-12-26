@@ -61,4 +61,3 @@ Turbops asks the jump host to open a TCP connection onward (`direct-tcpip`). Ope
 
 - A jump connection is not shared: two consoles behind the same bastion log in to it twice.
 - Each hop is a separate login, so a locked key file asks for its passphrase once per hop that uses it.
-- `keyring:` credentials are refused on any hop, before any server is asked.

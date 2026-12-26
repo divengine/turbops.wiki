@@ -68,7 +68,7 @@ The audit record: every operation, inventory changes included, `turbops audit li
 
 | Step | What |
 |---|---|
-| Web mode | Turbops in a browser on the same machine, with a token; consoles on unless `web_consoles` is false. Merged for the next version ([[Web Mode]]); accounts with a sign-in next |
+| Web mode | Turbops in a browser on the same machine, with a token; consoles on unless `web_consoles` is false. Accounts with a sign-in, each with its own folder (`--web-config`). Merged for the next version ([[Web Mode]]) |
 | Speed under load | Measured by hand |
 | Packaging and wiki for 0.1.0 | Acceptance by a person on Linux and Windows, native and web |
 

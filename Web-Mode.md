@@ -2,8 +2,12 @@
 
 > Coming in the next version of Turbops (merged, not yet released). Turbops 0.0.8 has no web mode.
 
-`turbops --web` opens the same desktop in a browser: the same windows, menus and keys, drawn by a terminal in
-the page. It is served on this machine only.
+Turbops opens the same desktop in a browser: the same windows, menus and keys, drawn by a terminal in the page.
+Two ways:
+
+- `turbops --web`: for you, on this machine, at an address with a secret token.
+- `turbops --web-config FILE`: for several people, each signing in with an account and each with a Turbops
+  folder of their own ("For several people" below).
 
 ```text
 turbops [--home FOLDER] --web [ADDRESS] [--res SIZE]
@@ -50,6 +54,47 @@ Then there is no Local console entry or key, connecting to a server says the con
 that open with a console do not open. The health panel and saved commands run apart still work. The desktop in
 a terminal ignores the setting.
 
-## Not yet
+## For several people
 
-Accounts with a sign-in (TurboFrame's hosted mode, `--web-config`) come in a later step.
+`turbops --web-config FILE` serves Turbops to the accounts of `FILE`. Each browser tab first shows a sign-in
+(account and password); Turbops starts only after it. `turbops web` writes and checks the file:
+
+```text
+turbops web configure FILE                guided creation or change of the file
+turbops web config check FILE             checks it as the server would
+turbops web user add ID --workspace WS    an account; its password is asked twice, only its hash is written
+turbops web user passwd|disable|enable ID
+turbops web workspace add ID ROOT
+```
+
+A small file, for this machine only:
+
+```yaml
+version: 1
+server:
+  listen: "127.0.0.1:8080"
+  public_url: "http://127.0.0.1:8080"
+  state: "/srv/turbops-web/state"     # the accounts' folders go here
+workspaces:
+  - id: ops
+    root: "/srv/turbops-web/ops"      # each account needs one; Turbops does not use it
+accounts:
+  - id: alice
+    name: Alice
+    password: "$argon2id$..."         # written by turbops web user add, never by hand
+    workspaces: [ops]
+```
+
+Then `turbops --web-config FILE`. The format is TurboFrame's hosted mode (its `docs/multiuser-web.md`).
+
+- **Each account has its own Turbops folder**, `STATE/ACCOUNT/home/.config/turbops`: its own inventory, known
+  hosts, audit record and settings. `--home` does not go with `--web-config`.
+- **The server's SSH agent never reaches an account.** Accounts log in with key files in their own folder, or a
+  password.
+- **Server consoles** open, unless that account's `settings.json` says `"web_consoles": false`. **The local
+  console** appears only if the file says `programs: allow`, which needs an isolation backend.
+- **Isolation matters.** Without a backend (the default), every session runs as the user who started the server,
+  so an account could read that user's files, a private key named by its full path among them. Run the server as
+  a user of its own with nothing else in its home, or set `execution.isolation: bubblewrap` (Linux) with
+  `execution.network: host`; without `network: host`, SSH reaches no server.
+- **A network address needs TLS**, the file's own or a proxy's on this machine.

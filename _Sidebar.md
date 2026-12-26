@@ -16,6 +16,7 @@
 * [[Saved Commands]]
 * [[Practical Workflows]]
 * [[Nested Applications]]
+* [[Web Mode]]
 
 **Reference**
 

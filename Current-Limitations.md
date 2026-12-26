@@ -24,7 +24,7 @@ What Turbops 0.0.8 does not do yet. Some of it is planned ([[Roadmap]]); some is
 | Editing groups, profiles and jump settings in the dialog | Edit `hosts.toml` by hand |
 | Settings other than the colours | Options > Colors keeps the theme; nothing else is set in the program |
 | Saving and restoring the open consoles | |
-| Web mode (Turbops in a browser) | Planned, with SSH consoles off unless turned on |
+| Web mode (Turbops in a browser) | Coming in the next version, on this machine with a token ([[Web Mode]]); accounts with a sign-in later |
 
 ## Operations
 
